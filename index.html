@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="description" content="Aerial robotics portfolio of Muhammad Mukhtar Bardi: autonomous VTOL aircraft, onboard perception, and the engineering behind them.">
+<meta name="description" content="Robotics portfolio of Muhammad Mukhtar Bardi, Modelling &amp; Simulation Engineer at Terra Industries: autonomous VTOL aircraft, flight simulation, onboard perception, and the engineering behind them.">
 <meta name="theme-color" content="#0E1215">
 <meta property="og:title" content="Bardi Aerial Robotics">
 <meta property="og:description" content="Autonomous machines, built and flown from the bare foam up.">
@@ -202,6 +202,15 @@ ol.steps p{font-size:.95rem;color:var(--ink-2)}
 .pubs .t{display:block;color:var(--ink);font-weight:600;line-height:1.4}
 .pubs .v{display:block;margin-top:.2rem;font-family:var(--f-mono);font-size:.78rem;color:var(--ink-2)}
 @media (max-width:560px){.pubs li{grid-template-columns:1fr;gap:.3rem}}
+.roles{list-style:none;margin:0;padding:0;display:grid}
+.roles>li{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
+.roles>li:last-child{border-bottom:0}
+.roles .when{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);padding-top:.3rem}
+.roles .when--now{color:var(--accent)}
+.roles h3{font-size:1.08rem;letter-spacing:-.01em;color:var(--ink)}
+.roles .org{display:block;margin-top:.15rem;font-family:var(--f-mono);font-size:.78rem;color:var(--ink-2)}
+.roles ul{margin:.55rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.96rem;display:grid;gap:.3rem}
+@media (max-width:560px){.roles>li{grid-template-columns:1fr;gap:.3rem}}
 .contact-list{display:grid;gap:.55rem;font-family:var(--f-mono);font-size:.9rem}
 .contact-list div{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:.8rem}
 .contact-list .k{color:var(--ink-3);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;padding-top:.15rem}
@@ -225,6 +234,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
       <a href="#work">Work</a>
       <a href="#experience">Experience</a>
       <a href="#publications">Publications</a>
+      <a href="#awards">Awards</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -237,19 +247,19 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
   <section class="band first">
     <div class="intro">
       <div class="intro__text">
-        <div class="eyebrow"><span>Aerial robotics</span><span>Zaria, Nigeria</span><span>2024&ndash;2026</span></div>
+        <div class="eyebrow"><span>Robotics engineer</span><span>Abuja, Nigeria</span><span>Aerial autonomy &amp; simulation</span></div>
         <h1>Autonomous machines, built and flown from the bare foam up.</h1>
-        <p class="standfirst">I design, fabricate and fly hybrid VTOL aircraft that do their own sensing in the air, and I build the perception and control that runs on them. <strong>What follows is the work itself, with the flight records, the failures I traced, and the numbers behind them.</strong></p>
+        <p class="standfirst">I design, fabricate and fly hybrid VTOL aircraft that do their own sensing in the air, I build the perception and control that runs on them, and at Terra Industries I build simulations of aircraft accurate enough to test their missions before they fly. <strong>What follows is the work itself, with the flight records, the failures I traced, and the numbers behind them.</strong></p>
       </div>
       <figure class="intro__me">
         <img src="img/portrait-head.png" alt="Muhammad Mukhtar Bardi.">
-        <figcaption><b>Muhammad Mukhtar Bardi</b><br>Mechatronics Engineering, ABU Zaria<br>Robotics Engineer Intern, Terrahaptix</figcaption>
+        <figcaption><b>Muhammad Mukhtar Bardi</b><br>B.Eng Mechatronics Engineering, ABU Zaria<br>Modelling &amp; Simulation Engineer, Terra Industries</figcaption>
       </figure>
     </div>
 
     <figure class="hero-fig">
       <img src="img/hero-airframe.jpg" alt="The finished SahelSense QuadPlane in three-quarter view: grey composite airframe, four lift motors on twin carbon booms, pusher propeller and twin tail.">
-      <figcaption><b>SahelSense.</b> Quad-lift plus pusher hybrid VTOL, 1.9 m span, scratch-built. Final-year project, Ahmadu Bello University, Zaria.</figcaption>
+      <figcaption><b>SahelSense.</b> Quad-lift plus pusher hybrid VTOL, 1.9 m span, scratch-built. Final-year project, Ahmadu Bello University, Zaria, and winner of the Faculty of Engineering&rsquo;s Best Student Project award.</figcaption>
     </figure>
 
     <div class="vid" style="margin-top:2rem">
@@ -275,13 +285,14 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
       <a class="card" href="#sahelsense">
         <img class="card__shot" src="img/in-flight.jpg" alt="The SahelSense QuadPlane airborne against a dusk sky over the test field.">
         <div class="card__body">
-          <div class="card__meta">Final-year project &middot; 2025&ndash;2026</div>
+          <div class="card__meta">Final-year project &middot; Best Student Project, 1st</div>
           <h3>SahelSense</h3>
           <p>A 1.9 m hybrid VTOL QuadPlane, scratch-built in composite, that computes vegetation indices onboard while it flies.</p>
           <div class="facts">
             <div><b>28</b><span>flights, including autonomous transition</span></div>
             <div><b>1.82:1</b><span>measured hover thrust-to-weight</span></div>
-            <div><b>ICRA</b><span>2027 submission</span></div>
+            <div><b>1st</b><span>Best Student Project, Faculty of Engineering</span></div>
+            <div><b>2</b><span>papers under review, incl. ICRA 2027</span></div>
           </div>
           <span class="more">Read more</span>
         </div>
@@ -307,7 +318,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
         <div class="card__body">
           <div class="card__meta">Team lead &middot; Shell competition 2025</div>
           <h3>Autonomous driving stack</h3>
-          <p>A ROS 2 planning, perception and control stack that drives a car through 14 goals in CARLA.</p>
+          <p>A ROS 2 planning, perception and control stack that drives a car through 14 goals in CARLA, alongside a ROS 2 pipeline for a tracked UGV.</p>
           <div class="facts">
             <div><b>Lead</b><span>Team ABU Zaria</span></div>
             <div><b>120 s</b><span>timed runs, synchronous simulation</span></div>
@@ -363,12 +374,58 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 
   <section class="band grid" id="experience">
     <div class="rail"><b>Experience</b><span>Industry</span></div>
-    <h2 class="sec">Robotics Engineer Intern, Terrahaptix</h2>
-    <p class="measure">Idu Industrial, Abuja. June 2025 to present. ROS 2 perception and control pipelines for UAV autonomy, including a 3D perception stack for sensor fusion. PX4 and ArduPilot SITL with Gazebo to validate flight behaviour before hardware. Edge-AI inference brought up and tested on companion computers alongside flight-stack tuning, on production timelines.</p>
-    <div class="stack"><span>ROS 2</span><span>PX4 / ArduPilot SITL</span><span>Gazebo</span><span>Edge AI</span><span>Digital twins</span></div>
+    <h2 class="sec">Experience</h2>
+    <ul class="roles measure">
+      <li>
+        <span class="when when--now">Oct 2026 &ndash; now</span>
+        <div>
+          <h3>Modelling &amp; Simulation Engineer</h3>
+          <span class="org">Terra Industries (formerly Terrahaptix) &middot; Idu Industrial, Abuja</span>
+          <ul>
+            <li>Build simulations of the company&rsquo;s fixed-wing, VTOL and FPV aircraft in Gazebo and JSBSim from their designs, parameters and flight logs, accurate enough for ArduPilot mission testing before flight.</li>
+            <li>Model battery consumption, drag and aerodynamic performance, and check each model against real flight data.</li>
+            <li>Lead the simulation of a new hybrid quadplane while it is still being designed, so design choices can be tested before the aircraft is built.</li>
+            <li>Built an in-house flight-log analysis tool that turns ArduPilot logs into PDF test reports, and prepare flight test campaign reports.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">Jun 2025 &ndash; Oct 2026</span>
+        <div>
+          <h3>Robotics Engineer Intern</h3>
+          <span class="org">Terrahaptix &middot; Idu Industrial, Abuja</span>
+          <ul>
+            <li>Built ROS 2 perception and control pipelines for UAV autonomy, including a 3D perception stack for sensor fusion.</li>
+            <li>Ran PX4 and ArduPilot SITL with Gazebo to validate flight behaviour before hardware testing.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">2024 &ndash; 2025</span>
+        <div>
+          <h3>Prototyping Engineer (remote, volunteer)</h3>
+          <span class="org">FundusAI Ltd</span>
+          <ul>
+            <li>Contributed to the design, simulation and prototyping of <a href="#lumina">Lumina</a>, a handheld smartphone-linked fundus camera for diabetic retinopathy screening at the point of care.</li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="when">Feb 2022 &ndash; Mar 2024</span>
+        <div>
+          <h3>Junior Mechanic (part-time)</h3>
+          <span class="org">NorthMech 16 Autoworks</span>
+          <ul>
+            <li>Ran computer diagnostics on BMW vehicles and did hands-on mechanical and electrical fault-finding, including engine rebuilds.</li>
+          </ul>
+        </div>
+      </li>
+    </ul>
+    <h3 class="sub">Toolkit</h3>
+    <div class="stack"><span>ROS 2 / ROS</span><span>Python</span><span>C / C++</span><span>PX4 / ArduPilot SITL</span><span>Gazebo</span><span>JSBSim</span><span>X-Plane</span><span>CARLA</span><span>Raspberry Pi</span><span>Orange Pi 5</span><span>ESP32</span><span>MediaPipe</span><span>OpenCV</span><span>YOLOv8</span><span>ONNX</span><span>RKNN</span><span>Flight-log analysis</span><span>Linux</span><span>Git</span><span>SolidWorks</span></div>
     <figure class="bleed hero-fig" style="margin-top:1rem">
       <img src="img/terrahaptix.jpg" alt="Two engineers working on a large tan UAV airframe opened up on a flight case, with avionics and structure exposed.">
-      <figcaption>Airframe work at Terrahaptix, Idu Industrial, Abuja.</figcaption>
+      <figcaption>Airframe work at Terra Industries (then Terrahaptix), Idu Industrial, Abuja.</figcaption>
     </figure>
   </section>
 
@@ -377,8 +434,12 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <h2 class="sec">Publications</h2>
     <ul class="pubs measure">
       <li>
-        <span class="st st--sub">Submitted</span>
-        <span><span class="t">Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing</span><span class="v">ICRA 2027 &middot; <a href="#sahelsense">SahelSense project</a></span></span>
+        <span class="st st--sub">Under review</span>
+        <span><span class="t">Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing</span><span class="v">M. M. Bardi (sole author) &middot; ICRA 2027 &middot; <a href="#sahelsense">SahelSense project</a></span></span>
+      </li>
+      <li>
+        <span class="st st--sub">Under review</span>
+        <span><span class="t">Predicting Thrust-Margin Collapse in the Virmaya-33A Hybrid VTOL Quadplane: Software-in-the-Loop Reproduction of a Documented Hover Failure Under Inertia, CG, and Motor-Model Uncertainty</span><span class="v">M. M. Bardi, A. A. Asimiyu &middot; <a href="#sahelsense">SahelSense project</a></span></span>
       </li>
       <li>
         <span class="st">In progress</span>
@@ -393,18 +454,54 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
         <span><span class="t">Proportional Navigation and State Estimation for Airborne Pursuit of Small UA</span><span class="v">Journal of Field Robotics</span></span>
       </li>
     </ul>
+    <p class="measure" style="margin-top:1rem;font-family:var(--f-mono);font-size:.8rem;color:var(--ink-3)">ORCID <a href="https://orcid.org/0009-0003-1789-6878">0009-0003-1789-6878</a></p>
+  </section>
+
+  <section class="band grid" id="awards">
+    <div class="rail"><b>Awards</b><span>Recognition</span></div>
+    <h2 class="sec">Awards and press</h2>
+    <ul class="pubs measure">
+      <li>
+        <span class="st st--sub">Nov 2026</span>
+        <span><span class="t">Best Student Project, 1st Position</span><span class="v">Faculty of Engineering Exhibition Competition, Ahmadu Bello University, Zaria &middot; for <a href="#sahelsense">SahelSense</a></span></span>
+      </li>
+      <li>
+        <span class="st st--sub">2026</span>
+        <span><span class="t">OSRF Diversity Scholar, ROSCon 2026</span><span class="v">Toronto &middot; Open Source Robotics Foundation</span></span>
+      </li>
+      <li>
+        <span class="st">1 Dec 2026</span>
+        <span><span class="t">Featured in The Nation</span><span class="v"><a href="https://thenationonlineng.net/abu-graduate-wins-faculty-of-engineering-award-for-developing-hybrid-drone/">&ldquo;ABU graduate wins Faculty of Engineering award for developing hybrid drone&rdquo;</a></span></span>
+      </li>
+    </ul>
+
+    <h3 class="sub">Leadership and technical roles</h3>
+    <ul class="pubs measure">
+      <li><span class="st">2025</span><span><span class="t">Team Lead, Shell Eco-marathon Autonomous Programming Competition</span><span class="v">Team ABU Zaria &middot; <a href="#carla">project</a></span></span></li>
+      <li><span class="st">2024&ndash;2025</span><span><span class="t">Technical Lead, Shell Eco-marathon Electric Category</span><span class="v">Team ABU Zaria</span></span></li>
+      <li><span class="st">2024&ndash;now</span><span><span class="t">Program Director, ABU Zaria Raspberry Pi Community</span></span></li>
+      <li><span class="st">2024&ndash;2026</span><span><span class="t">Student society roles</span><span class="v">Membership Chairperson, SPE ABU Zaria (2026) &middot; Asst. Secretary General, NiMechE (2024) &middot; Social Media Manager, SPE (2024)</span></span></li>
+    </ul>
+
+    <h3 class="sub">Certifications</h3>
+    <ul class="pubs measure">
+      <li><span class="st">May 2025</span><span><span class="t">Autonomous Programming Competition</span><span class="v">Shell Eco-marathon</span></span></li>
+      <li><span class="st">Jan 2024</span><span><span class="t">Scientific Computing with Python</span><span class="v">freeCodeCamp</span></span></li>
+      <li><span class="st">Nov 2021</span><span><span class="t">CCNA: Introduction to Networks</span><span class="v">Cisco</span></span></li>
+    </ul>
   </section>
 
   <section class="band grid" id="contact">
     <div class="rail"><b>Contact</b><span>Get in touch</span></div>
     <h2 class="sec">Get in touch</h2>
-    <p class="measure">B.Eng Mechatronics Engineering at Ahmadu Bello University, Zaria. Defence and final examinations complete, results pending. I am glad to talk through any part of this in more detail, or to send drafts and flight logs.</p>
+    <p class="measure">B.Eng Mechatronics Engineering graduate of Ahmadu Bello University, Zaria, now Modelling &amp; Simulation Engineer at Terra Industries, Abuja. I want to build autonomous systems for African ecological and security problems. I am glad to talk through any part of this in more detail, or to send drafts and flight logs.</p>
     <div class="contact-list">
       <div><span class="k">Email</span><span><a href="mailto:muktarbardi@gmail.com">muktarbardi@gmail.com</a></span></div>
       <div><span class="k">GitHub</span><span><a href="https://github.com/mk-bardi">github.com/mk-bardi</a></span></div>
       <div><span class="k">LinkedIn</span><span><a href="https://linkedin.com/in/mkbardi">linkedin.com/in/mkbardi</a></span></div>
+      <div><span class="k">ORCID</span><span><a href="https://orcid.org/0009-0003-1789-6878">0009-0003-1789-6878</a></span></div>
       <div><span class="k">CV</span><span><a href="cv.pdf">Download CV (PDF)</a></span></div>
-      <div><span class="k">Based in</span><span>Kaduna, Nigeria</span></div>
+      <div><span class="k">Based in</span><span>Abuja, Nigeria</span></div>
     </div>
 
   </section>
@@ -418,7 +515,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
   <a class="back" href="#work">All projects</a>
 
   <section class="band first">
-    <div class="eyebrow"><span>Final-year project</span><span>ABU Zaria</span></div>
+    <div class="eyebrow"><span>Final-year project</span><span>ABU Zaria</span><span>Best Student Project, 1st</span></div>
     <h2 class="view-title">SahelSense: a hybrid VTOL that senses in the air</h2>
     <p class="standfirst">A survey over Sahel margins needs two things at once: vertical takeoff from whatever ground is available, and the endurance of a fixed wing once it is up. <strong>This aircraft lifts on four rotors, transitions to wing-borne flight under its own logic, and computes vegetation indices onboard rather than shipping raw imagery home.</strong></p>
     <figure class="hero-fig">
@@ -448,7 +545,8 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
         <tr><th>Test site</th><td>Zaria, Nigeria. 670&nbsp;m elevation</td></tr>
         <tr><th>Flights logged</th><td>28</td></tr>
         <tr><th>Supervisor</th><td>Dr. Y. Danbatta, ABU Zaria</td></tr>
-        <tr><th>Repository</th><td><a href="https://github.com/mk-bardi/Project-Timbuktu">github.com/mk-bardi/Project-Timbuktu</a></td></tr>
+        <tr><th>Recognition</th><td>Best Student Project, 1st Position, Faculty of Engineering Exhibition Competition, ABU Zaria, Nov 2026. <a href="https://thenationonlineng.net/abu-graduate-wins-faculty-of-engineering-award-for-developing-hybrid-drone/">Covered in The Nation</a></td></tr>
+        <tr><th>Repository</th><td><a href="https://github.com/mk-bardi/virmaya-33a">github.com/mk-bardi/virmaya-33a</a></td></tr>
       </table>
     </div>
 
@@ -614,9 +712,10 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
   </section>
 
   <section class="band grid">
-    <div class="rail"><b>05</b><span>Paper</span></div>
-    <h3 class="sec">Submitted to ICRA 2027</h3>
-    <p class="measure"><strong>Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing.</strong> Built on the platform above and on measured link capacity rather than assumed figures.</p>
+    <div class="rail"><b>05</b><span>Papers</span></div>
+    <h3 class="sec">Two papers under review</h3>
+    <p class="measure"><strong>Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing.</strong> M. M. Bardi, sole author. Under review for ICRA 2027. Built on the platform above and on measured link capacity rather than assumed figures.</p>
+    <p class="measure"><strong>Predicting Thrust-Margin Collapse in the Virmaya-33A Hybrid VTOL Quadplane: Software-in-the-Loop Reproduction of a Documented Hover Failure Under Inertia, CG, and Motor-Model Uncertainty.</strong> M. M. Bardi, A. A. Asimiyu. Under review. Reproduces in SITL the hover fault traced above.</p>
 
   </section>
 
@@ -1004,7 +1103,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 </article>
 
 <div class="wrap">
-  <footer class="foot">Muhammad Mukhtar Bardi &middot; Aerial robotics and autonomous systems &middot; Zaria, Nigeria</footer>
+  <footer class="foot">Muhammad Mukhtar Bardi &middot; Aerial robotics, simulation and autonomous systems &middot; Abuja, Nigeria</footer>
 </div>
 
 <script>
