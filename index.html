@@ -3,384 +3,237 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bardi Aerial Robotics | Muhammad Mukhtar Bardi</title>
 <meta name="description" content="Robotics portfolio of Muhammad Mukhtar Bardi, Modelling &amp; Simulation Engineer at Terra Industries: autonomous VTOL aircraft, flight simulation, onboard perception, and the engineering behind them.">
-<meta name="theme-color" content="#0E1215">
-<meta property="og:title" content="Bardi Aerial Robotics">
-<meta property="og:description" content="Autonomous machines, built and flown from the bare foam up.">
+<meta name="author" content="Muhammad Mukhtar Bardi">
+<meta name="theme-color" media="(prefers-color-scheme:light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme:dark)" content="#10161f">
+<link rel="canonical" href="https://mk-bardi.github.io/portfolio/">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23DB9542'/%3E%3Cpath d='M16 6 L18 14 L28 16 L18 18 L16 26 L14 18 L4 16 L14 14 Z' fill='%230E1215'/%3E%3C/svg%3E">
-<style>
-html{color-scheme:dark;background:#0E1215;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-html,body{margin:0}
-body{font:14px system-ui,-apple-system,sans-serif}
-img{max-width:100%}
-[hidden]{display:none!important}
-</style>
-<title>Bardi Aerial Robotics</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
-
-<style>
-:root{
-  color-scheme:dark;
-  --paper:#0E1215;
-  --surface:#161B20;
-  --surface-2:#1C232A;
-  --ink:#E8ECEF;
-  --ink-2:#A3AFB8;
-  --ink-3:#7A868F;
-  --rule:#283138;
-  --rule-strong:#3A454E;
-  --accent:#DB9542;
-  --accent-ink:#E8AC63;
-  --accent-soft:#2A2015;
-
-  --f-display:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;
-  --f-body:"Source Serif 4",Georgia,"Times New Roman",serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
-
-  --gut:clamp(1rem,4vw,3rem);
-  --rail:8.5rem;
-}
-*{box-sizing:border-box}
-body{
-  background:var(--paper);color:var(--ink);
-  font-family:var(--f-body);font-size:1.0625rem;line-height:1.62;
-  -webkit-font-smoothing:antialiased;
-}
-img{display:block;max-width:100%;height:auto}
-a{color:var(--accent-ink);text-decoration:none;border-bottom:1px solid color-mix(in srgb,var(--accent) 40%,transparent);transition:border-color .15s,color .15s}
-a:hover{border-bottom-color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-h1,h2,h3,h4{font-family:var(--f-display);font-weight:600;line-height:1.16;text-wrap:balance;margin:0}
-p{margin:0}
-::selection{background:var(--accent-soft);color:var(--ink)}
-
-.wrap{max-width:66rem;margin-inline:auto;padding-inline:var(--gut)}
-.band{padding-block:clamp(2.5rem,5.5vw,4.25rem);border-top:1px solid var(--rule)}
-.band.first{border-top:0}
-
-.grid{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);column-gap:2.25rem;row-gap:1.35rem;align-items:start}
-.grid > *{grid-column:2}
-.grid > .rail{grid-column:1;grid-row:1 / -1;position:sticky;top:calc(env(safe-area-inset-top,0px) + 1.5rem)}
-.grid > .bleed{grid-column:1 / -1}
-.measure{max-width:64ch}
-@media (max-width:760px){
-  .grid{grid-template-columns:minmax(0,1fr);row-gap:1.1rem}
-  .grid > *{grid-column:1}
-  .grid > .rail{grid-column:1;grid-row:auto;position:static;align-self:start}
-  .grid > .bleed{grid-column:1}
-}
-
-.rail{font-family:var(--f-mono);font-size:.7rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);padding-top:.42rem;border-top:2px solid var(--rule-strong);display:flex;flex-direction:column;gap:.2rem}
-.rail b{color:var(--accent);font-weight:500;letter-spacing:.14em}
-
-/* masthead */
-.masthead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:.75rem 1.5rem;padding-block:1.4rem 1.1rem;border-bottom:1px solid var(--rule)}
-.masthead .who{font-family:var(--f-display);font-weight:700;font-size:1.02rem;letter-spacing:-.005em}
-.masthead .who a{color:inherit;border-bottom:0}
-.masthead nav{display:flex;flex-wrap:wrap;gap:.35rem 1.15rem;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
-.masthead nav a{color:var(--ink-2);border-bottom:0}
-.masthead nav a:hover{color:var(--accent-ink)}
-
-/* hero */
-.eyebrow{font-family:var(--f-mono);font-size:.72rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:flex;flex-wrap:wrap;gap:.3rem .9rem}
-.eyebrow span:not(:first-child)::before{content:"/";color:var(--ink-3);margin-right:.9rem}
-h1{font-size:clamp(2rem,5.8vw,3.3rem);font-weight:700;letter-spacing:-.022em;margin-block:.85rem .9rem}
-.standfirst{font-size:clamp(1.06rem,2.1vw,1.2rem);color:var(--ink-2);max-width:56ch}
-.standfirst strong{color:var(--ink);font-weight:600}
-
-figure{margin:0}
-.hero-fig{margin-top:2rem}
-.hero-fig img{width:100%;border:1px solid var(--rule);border-radius:3px;background:var(--surface-2)}
-figcaption{font-family:var(--f-mono);font-size:.73rem;line-height:1.55;color:var(--ink-3);margin-top:.6rem}
-figcaption b{color:var(--ink-2);font-weight:500}
-
-.fig-doc img{width:100%;background:#fff;border:1px solid var(--rule);border-radius:3px;padding:.5rem}
-
-.mono{font-family:var(--f-mono);font-size:.88em;color:var(--ink);background:var(--surface-2);border:1px solid var(--rule);border-radius:2px;padding:.05em .3em;white-space:nowrap}
-
-/* ---- video ---- */
-.vid{display:grid;gap:1rem 1.6rem;grid-template-columns:minmax(0,auto) minmax(0,1fr);align-items:start;margin-top:.4rem}
-.vid video{max-height:30rem;width:auto;max-width:100%;display:block;border:1px solid var(--rule);border-radius:3px;background:#000}
-.vid__note{display:flex;flex-direction:column;gap:.55rem;max-width:42ch}
-.vid__note h4{font-size:1.02rem;letter-spacing:-.008em}
-.vid__note p{font-size:.95rem;color:var(--ink-2)}
-.vid--wide{grid-template-columns:minmax(0,1fr)}
-.vid--wide video{max-height:none;width:100%}
-@media (max-width:760px){.vid{grid-template-columns:minmax(0,1fr)}.vid video{max-height:26rem;margin-inline:auto}}
-
-/* ---- intro with portrait ---- */
-.intro{display:grid;grid-template-columns:minmax(0,1fr) 11rem;gap:1.4rem 2.75rem;align-items:start}
-.intro__me{display:flex;flex-direction:column;gap:.55rem;align-items:flex-start}
-.intro__me img{width:11rem;height:auto;border-radius:3px;
-  -webkit-mask-image:linear-gradient(to bottom,#000 76%,transparent 99%);
-  mask-image:linear-gradient(to bottom,#000 76%,transparent 99%)}
-.intro__me figcaption{margin-top:0;line-height:1.7}
-@media (max-width:760px){
-  .intro{grid-template-columns:minmax(0,1fr);gap:1rem}
-  .intro__me{order:-1}
-  .intro__me img{width:7.25rem}
-}
-
-/* ---- project index cards ---- */
-.cards{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fit,minmax(min(19rem,100%),1fr));margin-top:.4rem}
-.card{
-  display:flex;flex-direction:column;
-  background:var(--surface);border:1px solid var(--rule);border-radius:4px;
-  overflow:hidden;transition:border-color .16s,transform .16s;
-}
-.card:hover{border-color:var(--rule-strong);transform:translateY(-2px)}
-.card__shot{aspect-ratio:16/10;width:100%;object-fit:cover;background:var(--surface-2);border-bottom:1px solid var(--rule)}
-.card__shot--none{
-  display:flex;align-items:center;justify-content:center;text-align:center;padding:1.2rem;
-  background:
-    repeating-linear-gradient(135deg,transparent 0 9px,color-mix(in srgb,var(--rule) 55%,transparent) 9px 10px),
-    var(--surface-2);
-  border-bottom:1px solid var(--rule);
-}
-.card__shot--none span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);line-height:1.8}
-.card__body{display:flex;flex-direction:column;gap:.6rem;padding:1.05rem 1.15rem 1.25rem;flex:1}
-.card__meta{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
-.card h3{font-size:1.18rem;letter-spacing:-.014em;color:var(--ink)}
-.card p{font-size:.95rem;color:var(--ink-2)}
-.facts{display:flex;flex-direction:column;gap:.28rem;margin-top:.1rem}
-.facts div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.55rem;font-family:var(--f-mono);font-size:.74rem;color:var(--ink-2);font-variant-numeric:tabular-nums}
-.facts b{color:var(--accent);font-weight:500}
-.more{margin-top:auto;padding-top:.85rem;font-family:var(--f-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink);border-bottom:0;display:inline-flex;align-items:center;gap:.4rem;align-self:flex-start}
-.more::after{content:"\2192";transition:transform .16s}
-.card:hover .more::after{transform:translateX(3px)}
-
-/* back link */
-.back{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);border-bottom:0;display:inline-flex;gap:.45rem;align-items:center;padding-block:1.4rem .2rem}
-.back::before{content:"\2190"}
-.back:hover{color:var(--accent-ink)}
-
-/* spec table */
-.spec-wrap{overflow-x:auto}
-table.spec{border-collapse:collapse;width:100%;font-size:.95rem}
-table.spec th,table.spec td{text-align:left;vertical-align:top;padding:.62rem .9rem .62rem 0;border-bottom:1px solid var(--rule)}
-table.spec th{font-family:var(--f-mono);font-weight:400;font-size:.75rem;letter-spacing:.07em;text-transform:uppercase;color:var(--ink-3);width:14rem;padding-right:1.5rem}
-table.spec td{font-variant-numeric:tabular-nums;color:var(--ink)}
-table.spec tr:last-child th,table.spec tr:last-child td{border-bottom:0}
-
-/* galleries */
-.gallery{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(15rem,100%),1fr));margin-top:.4rem}
-.gallery img{width:100%;border:1px solid var(--rule);border-radius:3px;aspect-ratio:4/5;object-fit:cover;background:var(--surface-2)}
-.gallery--wide img{aspect-ratio:4/3}
-
-/* slots */
-.slot{border:1.5px dashed var(--accent);background:var(--accent-soft);border-radius:3px;padding:1rem 1.1rem;display:flex;flex-direction:column;gap:.4rem}
-.slot__tag{font-family:var(--f-mono);font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
-.slot p{font-size:.95rem;color:var(--ink-2);max-width:60ch}
-.slot--media{min-height:9rem;justify-content:center;align-items:flex-start}
-.fill{font-family:var(--f-mono);font-size:.9em;color:var(--accent-ink);background:var(--accent-soft);border-bottom:1.5px dashed var(--accent);padding:.05em .3em}
-
-/* steps */
-ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:.1rem;counter-reset:step}
-ol.steps li{counter-increment:step;display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:.9rem;padding:.85rem 0;border-bottom:1px solid var(--rule)}
-ol.steps li:last-child{border-bottom:0}
-ol.steps li > *{grid-column:2}
-ol.steps li::before{content:"T" counter(step,decimal-leading-zero);grid-column:1;grid-row:1;font-family:var(--f-mono);font-size:.78rem;font-weight:500;color:var(--accent);padding-top:.22rem}
-ol.steps--d li::before{content:"D" counter(step,decimal-leading-zero)}
-ol.steps h4{font-size:1rem;font-weight:600;margin-bottom:.15rem}
-ol.steps p{font-size:.95rem;color:var(--ink-2)}
-
-.result{border-left:3px solid var(--accent);padding:.15rem 0 .15rem 1.15rem;display:grid;gap:.5rem}
-.result .lede{font-size:1.1rem;font-weight:600;font-family:var(--f-display);letter-spacing:-.01em}
-.result p{color:var(--ink-2);font-size:.98rem;max-width:60ch}
-
-.stack{display:flex;flex-wrap:wrap;gap:.35rem}
-.stack span{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.05em;color:var(--ink-2);background:var(--surface-2);border:1px solid var(--rule);border-radius:2px;padding:.2rem .45rem}
-
-.pubs{list-style:none;margin:0;padding:0;display:grid}
-.pubs li{display:grid;grid-template-columns:7.5rem minmax(0,1fr);gap:1rem;padding:.8rem 0;border-bottom:1px solid var(--rule)}
-.pubs li:last-child{border-bottom:0}
-.pubs .st{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);padding-top:.25rem}
-.pubs .st--sub{color:var(--accent)}
-.pubs .t{display:block;color:var(--ink);font-weight:600;line-height:1.4}
-.pubs .v{display:block;margin-top:.2rem;font-family:var(--f-mono);font-size:.78rem;color:var(--ink-2)}
-@media (max-width:560px){.pubs li{grid-template-columns:1fr;gap:.3rem}}
-.roles{list-style:none;margin:0;padding:0;display:grid}
-.roles>li{display:grid;grid-template-columns:9rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--rule)}
-.roles>li:last-child{border-bottom:0}
-.roles .when{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3);padding-top:.3rem}
-.roles .when--now{color:var(--accent)}
-.roles h3{font-size:1.08rem;letter-spacing:-.01em;color:var(--ink)}
-.roles .org{display:block;margin-top:.15rem;font-family:var(--f-mono);font-size:.78rem;color:var(--ink-2)}
-.roles ul{margin:.55rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.96rem;display:grid;gap:.3rem}
-@media (max-width:560px){.roles>li{grid-template-columns:1fr;gap:.3rem}}
-.contact-list{display:grid;gap:.55rem;font-family:var(--f-mono);font-size:.9rem}
-.contact-list div{display:grid;grid-template-columns:5.5rem minmax(0,1fr);gap:.8rem}
-.contact-list .k{color:var(--ink-3);font-size:.75rem;letter-spacing:.09em;text-transform:uppercase;padding-top:.15rem}
-
-footer.foot{padding-block:2rem 3rem;border-top:1px solid var(--rule);color:var(--ink-3);font-family:var(--f-mono);font-size:.73rem}
-
-h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
-.sub{font-size:1.1rem;letter-spacing:-.01em;margin-top:.5rem}
-.view-title{font-size:clamp(1.75rem,4.6vw,2.6rem);font-weight:700;letter-spacing:-.02em;margin-block:.5rem .75rem}
-
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
-</style>
+<meta property="og:url" content="https://mk-bardi.github.io/portfolio/">
+<meta property="og:title" content="Bardi Aerial Robotics | Muhammad Mukhtar Bardi">
+<meta property="og:description" content="Autonomous machines, built and flown from the bare foam up.">
+<meta property="og:image" content="https://mk-bardi.github.io/portfolio/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A hybrid VTOL aircraft climbing into a dusk sky, beside the words: Autonomous machines, built and flown from the bare foam up.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2048%2048'%3E%3Crect%20width='48'%20height='48'%20rx='9'%20fill='%232d4874'/%3E%3Cg%20fill='%23fff'%20transform='rotate(-90%2024%2024)%20translate(1%200)'%3E%3Cpath%20d='M7%2013.500h31v3H7zM7%2031.500h31v3H7z'/%3E%3Cpath%20d='M5%2012h5l4%209v6l-4%209H5l3.500-9v-6z'/%3E%3Cpath%20d='M26%204h6l1.500%2016v8L32%2044h-6l-1.500-16v-8z'/%3E%3Cpath%20d='M17%2024c3-3.400%208-4.300%2014-4.200%207%20.2%2011.500%202%2013%204.200-1.500%202.200-6%204-13%204.200-6%20.1-11-.8-14-4.200z'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>
+  // 'has-clip' lets the opening clip play; without it (reduced motion, data saver) the still picture stays
+  document.documentElement.classList.add('js');
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches && !(navigator.connection && navigator.connection.saveData)) document.documentElement.classList.add('has-clip');
+</script>
+<script src="site.js" defer></script>
+<noscript><style>[data-view][hidden]{display:block!important}</style></noscript>
 </head>
 <body>
+<a class="skip" href="#work">Skip to projects</a>
 
-
-<div class="wrap">
-  <header class="masthead">
-    <div class="who"><a href="#work">Muhammad Mukhtar Bardi</a></div>
-    <nav>
-      <a href="#work">Work</a>
-      <a href="#experience">Experience</a>
-      <a href="#publications">Publications</a>
-      <a href="#awards">Awards</a>
-      <a href="#contact">Contact</a>
+<!-- ==================== HEADER ====================
+     On the home page the links are the sections below. On a project page site.js swaps
+     them for that project's own sections, read from each <div class="rail">. -->
+<header class="bar">
+  <div class="bar__in wrap">
+    <a class="bar__name" href="#">Muhammad Mukhtar Bardi</a>
+    <nav class="bar__nav" aria-label="Sections">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
     </nav>
-  </header>
-</div>
+    <a class="btn btn--solid bar__cv" href="cv.pdf">CV</a>
+    <button class="bar__menu" type="button" aria-haspopup="dialog">Menu</button>
+  </div>
+  <div class="route" aria-hidden="true"></div>
+</header>
+<script>if (!location.hash) document.querySelector('.bar').classList.add('is-over')</script>
 
-<!-- ==================== INDEX ==================== -->
+<!-- ==================== HOME ==================== -->
 <main id="index">
-<div class="wrap">
 
-  <section class="band first">
-    <div class="intro">
-      <div class="intro__text">
-        <div class="eyebrow"><span>Robotics engineer</span><span>Abuja, Nigeria</span><span>Aerial autonomy &amp; simulation</span></div>
-        <h1>Autonomous machines, built and flown from the bare foam up.</h1>
-        <p class="standfirst">I design, fabricate and fly hybrid VTOL aircraft that do their own sensing in the air, I build the perception and control that runs on them, and at Terra Industries I build simulations of aircraft accurate enough to test their missions before they fly. <strong>What follows is the work itself, with the flight records, the failures I traced, and the numbers behind them.</strong></p>
-      </div>
-      <figure class="intro__me">
-        <img src="img/portrait-head.png" alt="Muhammad Mukhtar Bardi.">
-        <figcaption><b>Muhammad Mukhtar Bardi</b><br>B.Eng Mechatronics Engineering, ABU Zaria<br>Modelling &amp; Simulation Engineer, Terra Industries</figcaption>
-      </figure>
+  <section class="hero" aria-label="Introduction">
+    <div class="hero__media">
+      <picture>
+        <source media="(max-width:47.5rem)" srcset="img/launch-tall-start.webp">
+        <img src="img/launch-start.webp" width="1788" height="1004" alt="" fetchpriority="high">
+      </picture>
+      <video muted playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1" data-wide="video/launch" data-tall="video/launch-tall"></video>
+      <picture>
+        <source media="(max-width:47.5rem)" srcset="img/launch-tall-rest.webp">
+        <img class="hero__rest" src="img/launch-rest.webp" width="1788" height="1004" alt="The SahelSense QuadPlane climbing away into a dusk sky above the test field.">
+      </picture>
     </div>
-
-    <figure class="hero-fig">
-      <img src="img/hero-airframe.jpg" alt="The finished SahelSense QuadPlane in three-quarter view: grey composite airframe, four lift motors on twin carbon booms, pusher propeller and twin tail.">
-      <figcaption><b>SahelSense.</b> Quad-lift plus pusher hybrid VTOL, 1.9 m span, scratch-built. Final-year project, Ahmadu Bello University, Zaria, and winner of the Faculty of Engineering&rsquo;s Best Student Project award.</figcaption>
-    </figure>
-
-    <div class="vid" style="margin-top:2rem">
-      <video controls preload="metadata" playsinline poster="video/flight-poster.jpg" aria-label="The SahelSense QuadPlane launching vertically and climbing away at the test field.">
-        <source src="video/flight.mp4" type="video/mp4">
-        Your browser cannot play this video.
-      </video>
-      <div class="vid__note">
-        <h4>It flies</h4>
-        <p>Vertical launch and climb-out at the test field outside Zaria, near last light. The four lift rotors take it off the ground, and the wing takes over once it has the speed.</p>
-        <p>One flight from a record of 28. The full account, with the propulsion analysis and the onboard perception work, is under <a href="#sahelsense">SahelSense</a>.</p>
+    <div class="hero__in wrap">
+      <h1>Autonomous machines, built and flown from the bare foam up.</h1>
+      <div class="hero__more">
+        <p class="hero__lead">I design, fabricate and fly hybrid VTOL aircraft that do their own sensing in the air, and I build the perception and control that runs on them.</p>
+        <p class="hero__cta"><a class="btn btn--light" href="#work">See the work</a> <a class="btn btn--line" href="cv.pdf">Download CV</a></p>
+      </div>
+      <div class="hero__cap">
+        <p>SahelSense lifting off at the test field outside Zaria, near last light.</p>
+        <button type="button" data-watch="video/flight.mp4" data-poster="video/flight-poster.jpg" data-ar="720/1280" data-note="Vertical launch and climb-out at the test field outside Zaria, near last light. One flight from a record of 28." hidden><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 0 9.5 5l-8 5z"/></svg>Watch the flight, 0:32</button>
+        <button type="button" class="hero__ctl" hidden>Pause</button>
       </div>
     </div>
   </section>
 
-  <section class="band grid" id="work">
-    <div class="rail"><b>Work</b><span>Projects</span></div>
-    <h2 class="sec">Projects</h2>
-    <p class="measure">Each one was taken from design to something that actually runs. Open any of them for the full account, with the decisions and the results behind it.</p>
-
-    <div class="bleed cards">
-
-      <a class="card" href="#sahelsense">
-        <img class="card__shot" src="img/in-flight.jpg" alt="The SahelSense QuadPlane airborne against a dusk sky over the test field.">
-        <div class="card__body">
-          <div class="card__meta">Final-year project &middot; Best Student Project, 1st</div>
-          <h3>SahelSense</h3>
-          <p>A 1.9 m hybrid VTOL QuadPlane, scratch-built in composite, that computes vegetation indices onboard while it flies.</p>
-          <div class="facts">
-            <div><b>28</b><span>flights, including autonomous transition</span></div>
-            <div><b>1.82:1</b><span>measured hover thrust-to-weight</span></div>
-            <div><b>1st</b><span>Best Student Project, Faculty of Engineering</span></div>
-            <div><b>2</b><span>papers under review, incl. ICRA 2027</span></div>
-          </div>
-          <span class="more">Read more</span>
-        </div>
-      </a>
-
-      <a class="card" href="#hand">
-        <img class="card__shot" src="img/hand-card.jpg" alt="The printed robotic hand holding the same gesture as the human hand beside it.">
-        <div class="card__body">
-          <div class="card__meta">Ongoing &middot; InMoov platform</div>
-          <h3>Vision-controlled hand</h3>
-          <p>A printed hand and forearm that copies a human hand live, from the camera feed alone, with the pipeline running on the robot itself.</p>
-          <div class="facts">
-            <div><b>5</b><span>tendon-driven fingers</span></div>
-            <div><b>ESP32</b><span>CAM for gesture capture</span></div>
-            <div><b>Edge</b><span>ported off laptop to Pi and Orange Pi</span></div>
-          </div>
-          <span class="more">Read more</span>
-        </div>
-      </a>
-
-      <a class="card" href="#carla">
-        <img class="card__shot" src="img/carla-card.jpg" alt="The CARLA simulator mid-run, a car driving a suburban street.">
-        <div class="card__body">
-          <div class="card__meta">Team lead &middot; Shell competition 2025</div>
-          <h3>Autonomous driving stack</h3>
-          <p>A ROS 2 planning, perception and control stack that drives a car through 14 goals in CARLA, alongside a ROS 2 pipeline for a tracked UGV.</p>
-          <div class="facts">
-            <div><b>Lead</b><span>Team ABU Zaria</span></div>
-            <div><b>120 s</b><span>timed runs, synchronous simulation</span></div>
-            <div><b>14</b><span>goals, pure-pursuit steering</span></div>
-            <div><b>A*</b><span>routes over the road network</span></div>
-          </div>
-          <span class="more">Read more</span>
-        </div>
-      </a>
-
-      <a class="card" href="#lumina">
-        <img class="card__shot" src="img/lumina-card.jpg" alt="Render of the FundusAI Lumina handheld retinal imaging device.">
-        <div class="card__body">
-          <div class="card__meta">FundusAI &middot; 2024&ndash;2025</div>
-          <h3>Lumina</h3>
-          <p>A handheld, smartphone-linked fundus camera that screens for diabetic retinopathy at the point of care.</p>
-          <div class="facts">
-            <div><b>&lt;3 s</b><span>detection target, at the point of care</span></div>
-            <div><b>Role</b><span>design, simulation, prototyping</span></div>
-            <div><b>Status</b><span>pre-clinical</span></div>
-          </div>
-          <span class="more">Read more</span>
-        </div>
-      </a>
-
-      <a class="card" href="#medicaid">
-        <img class="card__shot" src="img/medicaid-render.jpg" alt="CAD render of the MEDIC-AID dispenser, a white column with three chutes and a collection tray.">
-        <div class="card__body">
-          <div class="card__meta">Group project &middot; Designed and simulated</div>
-          <h3>MEDIC-AID</h3>
-          <p>A three-drug dispenser that counts pills as they fall, and tells a caregiver when a dose does not come out.</p>
-          <div class="facts">
-            <div><b>3</b><span>hoppers, one dose assembled from them</span></div>
-            <div><b>Piezo</b><span>drop sensing, closed-loop dispensing</span></div>
-            <div><b>Telegram</b><span>caregiver alerts and remote control</span></div>
-          </div>
-          <span class="more">Read more</span>
-        </div>
-      </a>
-
-      <!--
-        ADDING A PROJECT
-        1. Copy one <a class="card" href="#slug"> block above and edit it.
-           With a photo:    <img class="card__shot" src="img/your-shot.jpg" alt="...">
-           Without a photo: <div class="card__shot card__shot--none"><span>Project name</span></div>
-        2. Copy an <article data-view="slug"> block further down and edit it.
-           The href and the data-view must be the same slug.
-        The grid reflows on its own, so there is no count to update anywhere.
-      -->
-
+  <section class="about wrap" id="about">
+    <div class="about__me"><img src="img/portrait.png" srcset="img/w/portrait-560.webp 560w" sizes="16rem" width="560" height="560" alt="Muhammad Mukhtar Bardi."></div>
+    <div class="about__text">
+      <h2>Muhammad Mukhtar Bardi</h2>
+      <p class="about__role">Robotics engineer in Abuja, Nigeria, working on aerial autonomy and simulation.</p>
+      <p class="lede">At Terra Industries I build simulations of aircraft accurate enough to test their missions before they fly. What follows is the work itself, with the flight records, the failures I traced, and the numbers behind them.</p>
     </div>
+    <dl class="pairs">
+      <div><dt>Now</dt><dd><a href="#experience">Modelling &amp; Simulation Engineer</a>, Terra Industries</dd></div>
+      <div><dt>Degree</dt><dd>B.Eng Mechatronics Engineering, Ahmadu Bello University, Zaria</dd></div>
+      <div><dt>Awards</dt><dd><a href="#awards">Best Student Project, 1st Position</a>, Faculty of Engineering, and OSRF Diversity Scholar, ROSCon 2026</dd></div>
+      <div><dt>Papers</dt><dd><a href="#publications">Two under review</a>, including ICRA 2027</dd></div>
+    </dl>
   </section>
 
-  <section class="band grid" id="experience">
-    <div class="rail"><b>Experience</b><span>Industry</span></div>
-    <h2 class="sec">Experience</h2>
-    <ul class="roles measure">
-      <li>
-        <span class="when when--now">Oct 2026 &ndash; now</span>
+  <!-- ========== WORK ========== -->
+  <section class="block wrap" id="work">
+    <div class="head">
+      <h2 class="sec">Projects</h2>
+      <p class="lede measure">Each one was taken from design to something that actually runs. Open any of them for the full account, with the decisions and the results behind it.</p>
+    </div>
+
+    <article class="feature" data-slug="sahelsense">
+      <div class="feature__head">
         <div>
+          <p class="meta">Final-year project &middot; Best Student Project, 1st</p>
+          <h3><a href="#sahelsense">SahelSense</a></h3>
+          <p class="lede">A 1.9 m hybrid VTOL QuadPlane, scratch-built in composite, that computes vegetation indices onboard while it flies.</p>
+          <a class="go" href="#sahelsense">Read the full account <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+        </div>
+        <dl class="nums">
+          <div><dt>flights, including autonomous transition</dt><dd>28</dd></div>
+          <div><dt>measured hover thrust-to-weight</dt><dd>1.82:1</dd></div>
+          <div><dt>Best Student Project, Faculty of Engineering</dt><dd>1st</dd></div>
+          <div><dt>papers under review, incl. ICRA 2027</dt><dd>2</dd></div>
+        </dl>
+      </div>
+
+      <!-- Labels sit at --x / --y (percent of the photo). The matching lines and numbers are in the SVG,
+           drawn on a 1500 x 1000 grid. Every label repeats a row of the SahelSense specification table. -->
+      <figure class="airframe">
+        <div class="airframe__plate">
+          <div class="airframe__photo">
+          <img class="shot" src="img/airframe-parts.jpg" srcset="img/w/airframe-parts-640.webp 640w, img/w/airframe-parts-1200.webp 1200w, img/w/airframe-parts-1500.webp 1500w" sizes="(max-width:84rem) 92vw, 77rem" width="1500" height="1000" loading="lazy" decoding="async" alt="The SahelSense aircraft from behind and above, standing on a concrete path: a long straight wing, four lift rotors on twin booms, a pusher propeller behind the fuselage, and the twin tail.">
+          <svg viewBox="0 0 1500 1000" aria-hidden="true">
+            <g class="lead"><path d="M92 96v300M1427 96v292M92 112h1335"/></g>
+            <g class="leads">
+              <path class="lead" d="M292 222v162M1028 166H800l-26 94M396 604l106-84M768 550v-54M1190 676l-128-12"/>
+              <circle class="dot" cx="292" cy="386" r="6"/><circle class="dot" cx="773" cy="264" r="6"/><circle class="dot" cx="506" cy="514" r="6"/><circle class="dot" cx="768" cy="492" r="6"/><circle class="dot" cx="1058" cy="664" r="6"/>
+            </g>
+            <g class="num">
+              <circle cx="760" cy="112" r="50"/><text x="760" y="132">1</text>
+              <circle cx="292" cy="400" r="50"/><text x="292" y="420">2</text>
+              <circle cx="765" cy="300" r="50"/><text x="765" y="320">3</text>
+              <circle cx="522" cy="500" r="50"/><text x="522" y="520">4</text>
+              <circle cx="768" cy="500" r="50"/><text x="768" y="520">5</text>
+              <circle cx="1056" cy="668" r="50"/><text x="1056" y="688">6</text>
+            </g>
+          </svg>
+          </div>
+          <ol class="airframe__parts">
+            <li class="is-span" style="--x:50.6%;--y:11.2%"><b>1.9 m</b> wingspan</li>
+            <li style="--x:9.5%;--y:18.4%">Hot-wired foam core, composite skin</li>
+            <li style="--x:68.4%;--y:13.6%;--w:min(22em,25.6cqw)"><b>Electronics bay:</b> SpeedyBee F405 Wing running ArduPlane, Raspberry&nbsp;Pi&nbsp;3B</li>
+            <li style="--x:6.4%;--y:58.4%"><b>Lift:</b> 4 &times; QM5010 380&nbsp;KV on 15&Prime; props</li>
+            <li style="--x:42.9%;--y:54.6%"><b>Pusher:</b> T-Motor AT3520</li>
+            <li style="--x:79.2%;--y:65.4%">Carbon booms</li>
+          </ol>
+        </div>
+        <figcaption>The airframe on the path outside the department at ABU Zaria, glassed but unpainted.</figcaption>
+      </figure>
+    </article>
+
+    <!--
+      ADDING A PROJECT
+      1. Copy one <article class="card"> block below and edit it. data-slug, the link, and the
+         data-view of the new page must all be the same word.
+           With a photo:    <img src="img/your-shot.jpg" alt="...">
+           Without a photo: <div class="card__shot card__shot--none">Project name</div>
+           With a preview:  add data-preview="video/your-preview.mp4" to card__shot (a few seconds, no sound)
+      2. Copy an <article data-view="slug"> block further down and edit it. Give each section
+         an id of the form slug/section, and a short name in its rail.
+      The grid, the header and the menu follow on their own.
+    -->
+    <div class="cards">
+
+      <article class="card" data-slug="hand">
+        <div class="card__shot shot" data-preview="video/preview-hand.mp4"><img src="img/hand-card.jpg" srcset="img/w/hand-card-640.webp 640w, img/w/hand-card-1100.webp 1100w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1100" height="688" loading="lazy" decoding="async" alt="The printed robotic hand holding the same gesture as the human hand beside it."></div>
+        <p class="meta">Ongoing &middot; InMoov platform</p>
+        <h3><a href="#hand">Vision-controlled hand</a></h3>
+        <p>A printed hand and forearm that copies a human hand live, from the camera feed alone, with the pipeline running on the robot itself.</p>
+        <ul class="facts">
+          <li><b>5</b><span>tendon-driven fingers</span></li>
+          <li><b>ESP32</b><span>CAM for gesture capture</span></li>
+          <li><b>Edge</b><span>ported off laptop to Pi and Orange Pi</span></li>
+        </ul>
+        <span class="go" aria-hidden="true">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </article>
+
+      <article class="card" data-slug="carla">
+        <div class="card__shot shot" data-preview="video/preview-carla.mp4"><img src="img/carla-rviz.jpg" srcset="img/w/carla-rviz-640.webp 640w, img/w/carla-rviz-1100.webp 1100w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1100" height="688" loading="lazy" decoding="async" alt="RViz during a CARLA run: LiDAR rings around the car on the right, its front camera view of the street on the left."></div>
+        <p class="meta">Team lead &middot; Shell competition 2025</p>
+        <h3><a href="#carla">Autonomous driving stack</a></h3>
+        <p>A ROS 2 planning, perception and control stack that drives a car through 14 goals in CARLA.</p>
+        <ul class="facts">
+          <li><b>Lead</b><span>Team ABU Zaria</span></li>
+          <li><b>120 s</b><span>timed runs, synchronous simulation</span></li>
+          <li><b>14</b><span>goals, pure-pursuit steering</span></li>
+          <li><b>A*</b><span>routes over the road network</span></li>
+        </ul>
+        <span class="go" aria-hidden="true">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </article>
+
+      <article class="card" data-slug="lumina">
+        <div class="card__shot shot"><img src="img/lumina-card.jpg" srcset="img/w/lumina-card-640.webp 640w, img/w/lumina-card-1100.webp 1100w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1100" height="688" loading="lazy" decoding="async" alt="Render of the FundusAI Lumina handheld retinal imaging device."></div>
+        <p class="meta">FundusAI &middot; 2024&ndash;2025</p>
+        <h3><a href="#lumina">Lumina</a></h3>
+        <p>A handheld, smartphone-linked fundus camera that screens for diabetic retinopathy at the point of care.</p>
+        <ul class="facts">
+          <li><b>&lt;3 s</b><span>detection target, at the point of care</span></li>
+          <li><b>Role</b><span>design, simulation, prototyping</span></li>
+          <li><b>Status</b><span>pre-clinical</span></li>
+        </ul>
+        <span class="go" aria-hidden="true">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </article>
+
+      <article class="card" data-slug="medicaid">
+        <div class="card__shot shot" data-preview="video/preview-medicaid.mp4"><img src="img/medicaid-render.jpg" srcset="img/w/medicaid-render-640.webp 640w, img/w/medicaid-render-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1500" height="822" loading="lazy" decoding="async" alt="CAD render of the MEDIC-AID dispenser, a white column with three chutes and a collection tray."></div>
+        <p class="meta">Group project &middot; Designed and simulated</p>
+        <h3><a href="#medicaid">MEDIC-AID</a></h3>
+        <p>A three-drug dispenser that counts pills as they fall, and tells a caregiver when a dose does not come out.</p>
+        <ul class="facts">
+          <li><b>3</b><span>hoppers, one dose assembled from them</span></li>
+          <li><b>Piezo</b><span>drop sensing, closed-loop dispensing</span></li>
+          <li><b>Telegram</b><span>caregiver alerts and remote control</span></li>
+        </ul>
+        <span class="go" aria-hidden="true">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section class="block block--tint" id="experience">
+    <div class="wrap">
+      <h2 class="sec">Experience</h2>
+      <div class="now">
+        <div class="role role--now">
+          <p class="meta">Oct 2026 &ndash; now</p>
           <h3>Modelling &amp; Simulation Engineer</h3>
-          <span class="org">Terra Industries (formerly Terrahaptix) &middot; Idu Industrial, Abuja</span>
+          <p class="org">Terra Industries (formerly Terrahaptix) &middot; Idu Industrial, Abuja</p>
           <ul>
             <li>Build simulations of the company&rsquo;s fixed-wing, VTOL and FPV aircraft in Gazebo and JSBSim from their designs, parameters and flight logs, accurate enough for ArduPilot mission testing before flight.</li>
             <li>Model battery consumption, drag and aerodynamic performance, and check each model against real flight data.</li>
@@ -388,125 +241,127 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
             <li>Built an in-house flight-log analysis tool that turns ArduPilot logs into PDF test reports, and prepare flight test campaign reports.</li>
           </ul>
         </div>
-      </li>
-      <li>
-        <span class="when">Jun 2025 &ndash; Oct 2026</span>
-        <div>
+        <figure>
+          <img src="img/terrahaptix.jpg" srcset="img/w/terrahaptix-640.webp 640w, img/w/terrahaptix-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1400" height="1054" loading="lazy" decoding="async" alt="Two engineers working on a large tan UAV airframe opened up on a flight case, with avionics and structure exposed.">
+          <figcaption>Airframe work at Terra Industries (then Terrahaptix), Idu Industrial, Abuja.</figcaption>
+        </figure>
+      </div>
+
+      <div class="earlier">
+        <div class="role">
+          <p class="meta">Jun 2025 &ndash; Oct 2026</p>
           <h3>Robotics Engineer Intern</h3>
-          <span class="org">Terrahaptix &middot; Idu Industrial, Abuja</span>
+          <p class="org">Terrahaptix &middot; Idu Industrial, Abuja</p>
           <ul>
             <li>Built ROS 2 perception and control pipelines for UAV autonomy, including a 3D perception stack for sensor fusion.</li>
             <li>Ran PX4 and ArduPilot SITL with Gazebo to validate flight behaviour before hardware testing.</li>
           </ul>
         </div>
-      </li>
-      <li>
-        <span class="when">2024 &ndash; 2025</span>
-        <div>
+        <div class="role">
+          <p class="meta">2024 &ndash; 2025</p>
           <h3>Prototyping Engineer (remote, volunteer)</h3>
-          <span class="org">FundusAI Ltd</span>
+          <p class="org">FundusAI Ltd</p>
           <ul>
             <li>Contributed to the design, simulation and prototyping of <a href="#lumina">Lumina</a>, a handheld smartphone-linked fundus camera for diabetic retinopathy screening at the point of care.</li>
           </ul>
         </div>
-      </li>
-      <li>
-        <span class="when">Feb 2022 &ndash; Mar 2024</span>
-        <div>
+        <div class="role">
+          <p class="meta">Feb 2022 &ndash; Mar 2024</p>
           <h3>Junior Mechanic (part-time)</h3>
-          <span class="org">NorthMech 16 Autoworks</span>
+          <p class="org">NorthMech 16 Autoworks</p>
           <ul>
             <li>Ran computer diagnostics on BMW vehicles and did hands-on mechanical and electrical fault-finding, including engine rebuilds.</li>
           </ul>
         </div>
-      </li>
-    </ul>
-    <h3 class="sub">Toolkit</h3>
-    <div class="stack"><span>ROS 2 / ROS</span><span>Python</span><span>C / C++</span><span>PX4 / ArduPilot SITL</span><span>Gazebo</span><span>JSBSim</span><span>X-Plane</span><span>CARLA</span><span>Raspberry Pi</span><span>Orange Pi 5</span><span>ESP32</span><span>MediaPipe</span><span>OpenCV</span><span>YOLOv8</span><span>ONNX</span><span>RKNN</span><span>Flight-log analysis</span><span>Linux</span><span>Git</span><span>SolidWorks</span></div>
-    <figure class="bleed hero-fig" style="margin-top:1rem">
-      <img src="img/terrahaptix.jpg" alt="Two engineers working on a large tan UAV airframe opened up on a flight case, with avionics and structure exposed.">
-      <figcaption>Airframe work at Terra Industries (then Terrahaptix), Idu Industrial, Abuja.</figcaption>
-    </figure>
-  </section>
+      </div>
 
-  <section class="band grid" id="publications">
-    <div class="rail"><b>Publications</b><span>Papers</span></div>
-    <h2 class="sec">Publications</h2>
-    <ul class="pubs measure">
-      <li>
-        <span class="st st--sub">Under review</span>
-        <span><span class="t">Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing</span><span class="v">M. M. Bardi (sole author) &middot; ICRA 2027 &middot; <a href="#sahelsense">SahelSense project</a></span></span>
-      </li>
-      <li>
-        <span class="st st--sub">Under review</span>
-        <span><span class="t">Predicting Thrust-Margin Collapse in the Virmaya-33A Hybrid VTOL Quadplane: Software-in-the-Loop Reproduction of a Documented Hover Failure Under Inertia, CG, and Motor-Model Uncertainty</span><span class="v">M. M. Bardi, A. A. Asimiyu &middot; <a href="#sahelsense">SahelSense project</a></span></span>
-      </li>
-      <li>
-        <span class="st">In progress</span>
-        <span><span class="t">Autonomy-Constrained Cycler Design: Propagating Rendezvous Guidance Limits into Trajectory Selection</span><span class="v">AAS/AIAA</span></span>
-      </li>
-      <li>
-        <span class="st">In progress</span>
-        <span><span class="t">Perception in the Loop: Onboard Index-Triggered Resurvey for Bandwidth-Denied Aerial Survey</span><span class="v">IROS 2027 &middot; submission March 2027</span></span>
-      </li>
-      <li>
-        <span class="st">In progress</span>
-        <span><span class="t">Proportional Navigation and State Estimation for Airborne Pursuit of Small UA</span><span class="v">Journal of Field Robotics</span></span>
-      </li>
-    </ul>
-    <p class="measure" style="margin-top:1rem;font-family:var(--f-mono);font-size:.8rem;color:var(--ink-3)">ORCID <a href="https://orcid.org/0009-0003-1789-6878">0009-0003-1789-6878</a></p>
-  </section>
-
-  <section class="band grid" id="awards">
-    <div class="rail"><b>Awards</b><span>Recognition</span></div>
-    <h2 class="sec">Awards and press</h2>
-    <ul class="pubs measure">
-      <li>
-        <span class="st st--sub">Nov 2026</span>
-        <span><span class="t">Best Student Project, 1st Position</span><span class="v">Faculty of Engineering Exhibition Competition, Ahmadu Bello University, Zaria &middot; for <a href="#sahelsense">SahelSense</a></span></span>
-      </li>
-      <li>
-        <span class="st st--sub">2026</span>
-        <span><span class="t">OSRF Diversity Scholar, ROSCon 2026</span><span class="v">Toronto &middot; Open Source Robotics Foundation</span></span>
-      </li>
-      <li>
-        <span class="st">1 Dec 2026</span>
-        <span><span class="t">Featured in The Nation</span><span class="v"><a href="https://thenationonlineng.net/abu-graduate-wins-faculty-of-engineering-award-for-developing-hybrid-drone/">&ldquo;ABU graduate wins Faculty of Engineering award for developing hybrid drone&rdquo;</a></span></span>
-      </li>
-    </ul>
-
-    <h3 class="sub">Leadership and technical roles</h3>
-    <ul class="pubs measure">
-      <li><span class="st">2025</span><span><span class="t">Team Lead, Shell Eco-marathon Autonomous Programming Competition</span><span class="v">Team ABU Zaria &middot; <a href="#carla">project</a></span></span></li>
-      <li><span class="st">2024&ndash;2025</span><span><span class="t">Technical Lead, Shell Eco-marathon Electric Category</span><span class="v">Team ABU Zaria</span></span></li>
-      <li><span class="st">2024&ndash;now</span><span><span class="t">Program Director, ABU Zaria Raspberry Pi Community</span></span></li>
-      <li><span class="st">2024&ndash;2026</span><span><span class="t">Student society roles</span><span class="v">Membership Chairperson, SPE ABU Zaria (2026) &middot; Asst. Secretary General, NiMechE (2024) &middot; Social Media Manager, SPE (2024)</span></span></li>
-    </ul>
-
-    <h3 class="sub">Certifications</h3>
-    <ul class="pubs measure">
-      <li><span class="st">May 2025</span><span><span class="t">Autonomous Programming Competition</span><span class="v">Shell Eco-marathon</span></span></li>
-      <li><span class="st">Jan 2024</span><span><span class="t">Scientific Computing with Python</span><span class="v">freeCodeCamp</span></span></li>
-      <li><span class="st">Nov 2021</span><span><span class="t">CCNA: Introduction to Networks</span><span class="v">Cisco</span></span></li>
-    </ul>
-  </section>
-
-  <section class="band grid" id="contact">
-    <div class="rail"><b>Contact</b><span>Get in touch</span></div>
-    <h2 class="sec">Get in touch</h2>
-    <p class="measure">B.Eng Mechatronics Engineering graduate of Ahmadu Bello University, Zaria, now Modelling &amp; Simulation Engineer at Terra Industries, Abuja. I want to build autonomous systems for African ecological and security problems. I am glad to talk through any part of this in more detail, or to send drafts and flight logs.</p>
-    <div class="contact-list">
-      <div><span class="k">Email</span><span><a href="mailto:muktarbardi@gmail.com">muktarbardi@gmail.com</a></span></div>
-      <div><span class="k">GitHub</span><span><a href="https://github.com/mk-bardi">github.com/mk-bardi</a></span></div>
-      <div><span class="k">LinkedIn</span><span><a href="https://linkedin.com/in/mkbardi">linkedin.com/in/mkbardi</a></span></div>
-      <div><span class="k">ORCID</span><span><a href="https://orcid.org/0009-0003-1789-6878">0009-0003-1789-6878</a></span></div>
-      <div><span class="k">CV</span><span><a href="cv.pdf">Download CV (PDF)</a></span></div>
-      <div><span class="k">Based in</span><span>Abuja, Nigeria</span></div>
+      <h3 class="sub">Toolkit</h3>
+      <div class="kit">
+        <div><h4>Robotics and autopilots</h4><ul><li>ROS 2 / ROS</li><li>PX4 / ArduPilot SITL</li><li>Flight-log analysis</li></ul></div>
+        <div><h4>Simulation</h4><ul><li>Gazebo</li><li>JSBSim</li><li>X-Plane</li><li>CARLA</li></ul></div>
+        <div><h4>Vision and edge AI</h4><ul><li>MediaPipe</li><li>OpenCV</li><li>YOLOv8</li><li>ONNX</li><li>RKNN</li></ul></div>
+        <div><h4>Embedded</h4><ul><li>Raspberry Pi</li><li>Orange Pi 5</li><li>ESP32</li></ul></div>
+        <div><h4>Languages and tools</h4><ul><li>Python</li><li>C / C++</li><li>Linux</li><li>Git</li><li>SolidWorks</li></ul></div>
+      </div>
     </div>
-
   </section>
 
-</div>
+  <!-- ========== PUBLICATIONS ==========
+       When a paper comes out: copy a list__group, change its <h3> to "Published", put it first,
+       and move the paper's <li> into it with a link to the published version. -->
+  <section class="block wrap" id="publications">
+    <div class="head head--row">
+      <h2 class="sec">Publications</h2>
+      <p class="orcid">ORCID <a href="https://orcid.org/0009-0003-1789-6878">0009-0003-1789-6878</a></p>
+    </div>
+    <div class="list">
+      <div class="list__group">
+        <h3>Under review</h3>
+        <ol>
+          <li><span class="t">Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing</span><span class="v">M.&nbsp;M.&nbsp;Bardi (sole author) &middot; ICRA 2027 &middot; <a href="#sahelsense/papers">SahelSense project</a></span></li>
+          <li><span class="t">Predicting Thrust-Margin Collapse in the Virmaya-33A Hybrid VTOL Quadplane: Software-in-the-Loop Reproduction of a Documented Hover Failure Under Inertia, CG, and Motor-Model Uncertainty</span><span class="v">M.&nbsp;M.&nbsp;Bardi, A.&nbsp;A.&nbsp;Asimiyu &middot; <a href="#sahelsense/propulsion">SahelSense project</a></span></li>
+        </ol>
+      </div>
+      <div class="list__group">
+        <h3>In progress</h3>
+        <ol>
+          <li><span class="t">Autonomy-Constrained Cycler Design: Propagating Rendezvous Guidance Limits into Trajectory Selection</span><span class="v">AAS/AIAA</span></li>
+          <li><span class="t">Perception in the Loop: Onboard Index-Triggered Resurvey for Bandwidth-Denied Aerial Survey</span><span class="v">IROS 2027 &middot; submission March 2027</span></li>
+          <li><span class="t">Proportional Navigation and State Estimation for Airborne Pursuit of Small UA</span><span class="v">Journal of Field Robotics</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AWARDS ========== -->
+  <section class="block block--tint" id="awards">
+    <div class="wrap">
+      <h2 class="sec">Awards and press</h2>
+      <ul class="trio">
+        <li><p class="meta">Nov 2026</p><span class="t">Best Student Project, 1st Position</span><span class="v">Faculty of Engineering Exhibition Competition, Ahmadu Bello University, Zaria &middot; for <a href="#sahelsense">SahelSense</a></span></li>
+        <li><p class="meta">2026</p><span class="t">OSRF Diversity Scholar, ROSCon 2026</span><span class="v">Toronto &middot; Open Source Robotics Foundation</span></li>
+        <li><p class="meta">1 Dec 2026</p><span class="t">Featured in The Nation</span><span class="v"><a href="https://thenationonlineng.net/abu-graduate-wins-faculty-of-engineering-award-for-developing-hybrid-drone/">&ldquo;ABU graduate wins Faculty of Engineering award for developing hybrid drone&rdquo;</a></span></li>
+      </ul>
+      <div class="duo">
+        <div>
+          <h3 class="sub">Leadership and technical roles</h3>
+          <ul>
+            <li><span class="meta">2025</span><div><span class="t">Team Lead, Shell Eco-marathon Autonomous Programming Competition</span><span class="v">Team ABU Zaria &middot; <a href="#carla">project</a></span></div></li>
+            <li><span class="meta">2024&ndash;2025</span><div><span class="t">Technical Lead, Shell Eco-marathon Electric Category</span><span class="v">Team ABU Zaria</span></div></li>
+            <li><span class="meta">2024&ndash;now</span><div><span class="t">Program Director, ABU Zaria Raspberry Pi Community</span></div></li>
+            <li><span class="meta">2024&ndash;2026</span><div><span class="t">Student society roles</span><span class="v">Membership Chairperson, SPE ABU Zaria (2026) &middot; Asst. Secretary General, NiMechE (2024) &middot; Social Media Manager, SPE (2024)</span></div></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="sub">Certifications</h3>
+          <ul>
+            <li><span class="meta">May 2025</span><div><span class="t">Autonomous Programming Competition</span><span class="v">Shell Eco-marathon</span></div></li>
+            <li><span class="meta">Jan 2024</span><div><span class="t">Scientific Computing with Python</span><span class="v">freeCodeCamp</span></div></li>
+            <li><span class="meta">Nov 2021</span><div><span class="t">CCNA: Introduction to Networks</span><span class="v">Cisco</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div class="wrap">
+      <div>
+        <h2 class="sec">Get in touch</h2>
+        <p class="lede">B.Eng Mechatronics Engineering graduate of Ahmadu Bello University, Zaria, now Modelling &amp; Simulation Engineer at Terra Industries, Abuja. I want to build autonomous systems for African ecological and security problems. I am glad to talk through any part of this in more detail, or to send drafts and flight logs.</p>
+        <a class="contact__mail" href="mailto:muktarbardi@gmail.com">muktarbardi@gmail.com</a>
+      </div>
+      <dl class="pairs">
+        <div><dt>GitHub</dt><dd><a href="https://github.com/mk-bardi">github.com/mk-bardi</a></dd></div>
+        <div><dt>LinkedIn</dt><dd><a href="https://linkedin.com/in/mkbardi">linkedin.com/in/mkbardi</a></dd></div>
+        <div><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0003-1789-6878">0009-0003-1789-6878</a></dd></div>
+        <div><dt>CV</dt><dd><a href="cv.pdf">Download CV (PDF)</a></dd></div>
+        <div><dt>Based in</dt><dd>Abuja, Nigeria</dd></div>
+      </dl>
+    </div>
+  </section>
+
 </main>
 
 <!-- ==================== VIEW: SAHELSENSE ==================== -->
@@ -519,12 +374,12 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <h2 class="view-title">SahelSense: a hybrid VTOL that senses in the air</h2>
     <p class="standfirst">A survey over Sahel margins needs two things at once: vertical takeoff from whatever ground is available, and the endurance of a fixed wing once it is up. <strong>This aircraft lifts on four rotors, transitions to wing-borne flight under its own logic, and computes vegetation indices onboard rather than shipping raw imagery home.</strong></p>
     <figure class="hero-fig">
-      <img src="img/airframe-abu-hero.jpg" alt="The SahelSense QuadPlane standing on a concrete path outside the engineering department at ABU Zaria, glassed but unpainted.">
+      <img src="img/airframe-abu-hero.jpg" srcset="img/w/airframe-abu-hero-640.webp 640w, img/w/airframe-abu-hero-1200.webp 1200w" sizes="(max-width:84rem) 92vw, 77rem" width="1700" height="1063" loading="lazy" decoding="async" alt="The SahelSense QuadPlane standing on a concrete path outside the engineering department at ABU Zaria, glassed but unpainted.">
       <figcaption><b>Outside the department at ABU Zaria</b>, glassed and rigged, on the path it launches from.</figcaption>
     </figure>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="sahelsense/aircraft">
     <div class="rail"><b>01</b><span>The aircraft</span></div>
     <h3 class="sec">Specification</h3>
     <div class="bleed spec-wrap">
@@ -551,31 +406,31 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </div>
 
     <div class="bleed gallery gallery--wide">
-      <figure>
-        <img src="img/airframe-rear.jpg" alt="The aircraft seen head-on from behind: four lift rotors on twin booms, the pusher propeller on the fuselage, and the twin tail.">
+      <figure style="--shape:1.245">
+        <img data-land src="img/airframe-rear.jpg" srcset="img/w/airframe-rear-640.webp 640w, img/w/airframe-rear-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1500" height="1205" loading="lazy" decoding="async" alt="The aircraft seen head-on from behind: four lift rotors on twin booms, the pusher propeller on the fuselage, and the twin tail.">
         <figcaption>The configuration in one view: four lift rotors on twin booms, pusher on the tail of the fuselage, twin fins.</figcaption>
       </figure>
-      <figure>
-        <img src="img/avionics-bay.jpg" alt="The open electronics bay of the aircraft with the battery being connected.">
+      <figure style="--shape:0.750">
+        <img src="img/avionics-bay.jpg" srcset="img/w/avionics-bay-640.webp 640w, img/w/avionics-bay-1200.webp 1200w" sizes="(max-width:60rem) 46vw, 19rem" width="1200" height="1600" loading="lazy" decoding="async" alt="The open electronics bay of the aircraft with the battery being connected.">
         <figcaption>Electronics bay open, battery going in before a sortie.</figcaption>
       </figure>
-      <figure>
-        <img src="img/integration-bench.jpg" alt="The aircraft on the floor with its bay open, beside a laptop running the ground station and the transmitter and telemetry gear.">
+      <figure style="--shape:0.750">
+        <img src="img/integration-bench.jpg" srcset="img/w/integration-bench-640.webp 640w, img/w/integration-bench-1200.webp 1200w" sizes="(max-width:60rem) 46vw, 19rem" width="1300" height="1733" loading="lazy" decoding="async" alt="The aircraft on the floor with its bay open, beside a laptop running the ground station and the transmitter and telemetry gear.">
         <figcaption>Integration and pre-flight: airframe, ground station, telemetry and transmitter, all on one floor.</figcaption>
       </figure>
-      <figure>
-        <img src="img/airframe-indoor.jpg" alt="The finished grey airframe from behind, showing the booms, twin tail and pusher propeller.">
+      <figure style="--shape:0.750">
+        <img src="img/airframe-indoor.jpg" srcset="img/w/airframe-indoor-640.webp 640w, img/w/airframe-indoor-1200.webp 1200w" sizes="(max-width:60rem) 46vw, 19rem" width="1300" height="1733" loading="lazy" decoding="async" alt="The finished grey airframe from behind, showing the booms, twin tail and pusher propeller.">
         <figcaption>Booms, twin tail and pusher, after paint.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="sahelsense/flight-test">
     <div class="rail"><b>02</b><span>Flight test</span></div>
     <h3 class="sec">28 flights, including autonomous transition</h3>
     <p class="measure">The aircraft has flown 28 times. That record covers manual hover, assisted hover, wing-borne cruise, and autonomous waypoint missions in which the aircraft transitions between hover and forward flight on its own, with no pilot input at the transition. Every flight was logged, and the logs are what the propulsion work below rests on.</p>
     <div class="bleed vid">
-      <video controls preload="metadata" playsinline poster="video/flight-poster.jpg" aria-label="Vertical launch and climb-out at the test field.">
+      <video controls preload="none" playsinline data-len="0:32" style="--ar:720/1248" data-poster="video/flight-poster.jpg" aria-label="Vertical launch and climb-out at the test field.">
         <source src="video/flight.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -588,7 +443,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 
     <h4 class="sub">Hover at the department</h4>
     <div class="bleed vid">
-      <video controls preload="metadata" playsinline poster="video/hover-daylight-poster.jpg" aria-label="The aircraft holding a hover in front of the engineering building at ABU Zaria, in daylight.">
+      <video controls preload="none" playsinline data-len="0:18" style="--ar:720/1280" data-poster="video/hover-daylight-poster.jpg" aria-label="The aircraft holding a hover in front of the engineering building at ABU Zaria, in daylight.">
         <source src="video/hover-daylight.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -600,7 +455,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 
     <h4 class="sub">Ground station</h4>
     <div class="bleed vid vid--wide">
-      <video controls preload="metadata" playsinline poster="video/groundstation-poster.jpg" aria-label="Ground control station showing the aircraft on the map, parameter list and the airframe on the bench.">
+      <video controls preload="none" playsinline data-len="0:14" style="--ar:1280/720" data-poster="video/groundstation-poster.jpg" aria-label="Ground control station showing the aircraft on the map, parameter list and the airframe on the bench.">
         <source src="video/groundstation.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -611,7 +466,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="sahelsense/propulsion">
     <div class="rail"><b>03</b><span>Propulsion</span></div>
     <h3 class="sec">A hover fault, traced rather than tuned</h3>
     <p class="measure">The aircraft climbed away cleanly and then could not hold altitude. It drifted sideways or sank from around a metre and a half, and throttle stopped answering above roughly half stick. It did this in QLOITER and also in QSTABILIZE, which is manual throttle with no autonomous altitude correction at all, and it kept doing it across many arms, sessions and hardware changes.</p>
@@ -645,8 +500,8 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </ol>
 
     <div class="bleed gallery gallery--wide">
-      <figure>
-        <img src="img/motors-compared.jpg" alt="The old QM4208 380 KV motor held beside the larger QM5010 380 KV fitted to a boom.">
+      <figure style="--shape:0.562">
+        <img style="object-position:50% 78%" src="img/motors-compared.jpg" srcset="img/w/motors-compared-640.webp 640w, img/w/motors-compared-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1956" loading="lazy" decoding="async" alt="The old QM4208 380 KV motor held beside the larger QM5010 380 KV fitted to a boom.">
         <figcaption>What the fix looked like. The QM4208 that came off, beside the QM5010 that went on, both 380&nbsp;KV.</figcaption>
       </figure>
     </div>
@@ -654,7 +509,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <h4 class="sub">What the logs looked like</h4>
     <div class="bleed">
       <figure class="fig-doc">
-        <img src="img/rcou-saturation.jpg" alt="ArduPilot log browser showing RCOU channels 5 to 8, the four lift motor outputs, across several arms. All four traces sit near the 1900 to 1950 PWM ceiling throughout each hover segment.">
+        <img src="img/rcou-saturation.jpg" srcset="img/w/rcou-saturation-640.webp 640w, img/w/rcou-saturation-1200.webp 1200w" sizes="(max-width:84rem) 92vw, 77rem" width="1600" height="847" loading="lazy" decoding="async" alt="ArduPilot log browser showing RCOU channels 5 to 8, the four lift motor outputs, across several arms. All four traces sit near the 1900 to 1950 PWM ceiling throughout each hover segment.">
         <figcaption>Lift motor outputs across several arms, ArduPlane 4.6.3. All four channels run against the 1949 ceiling through every hover segment, which is the picture of a controller asking for thrust that is not there.</figcaption>
       </figure>
     </div>
@@ -679,7 +534,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 
   </section>
 
-<section class="band grid">
+<section class="band grid" id="sahelsense/perception">
     <div class="rail"><b>04</b><span>Perception</span></div>
     <h3 class="sec">Indices computed in the air, not on the ground</h3>
     <p class="measure">The aircraft runs a GLI vegetation-index module and YOLOv8n inference on a Raspberry Pi 3B, through ONNX, against imagery from a SIYI A8 Mini. The reason is bandwidth. A survey aircraft working over the Sahel cannot count on a link that will carry raw imagery home, so the useful product has to be formed onboard and the link has to carry the result instead of the input. That constraint is the subject of the paper below.</p>
@@ -687,7 +542,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure">Before it goes up, the pipeline is exercised on the bench against a live feed. Two things run at once: detection, with boxes and confidences drawn on the frame, and the vegetation index, rendered beside the raw view so the two can be compared directly. Hold something green in front of the camera and it is the only thing that lights up in the index view while the rest of the scene falls away, which is exactly the behaviour the index has to have before it is worth flying.</p>
 
     <div class="bleed vid vid--wide">
-      <video controls preload="metadata" playsinline poster="video/perception-bench-poster.jpg" aria-label="Bench test of the onboard perception pipeline: live detection with bounding boxes, and the vegetation index rendered beside the raw camera view.">
+      <video controls preload="none" playsinline data-len="0:31" style="--ar:1280/720" data-poster="video/perception-bench-poster.jpg" aria-label="Bench test of the onboard perception pipeline: live detection with bounding boxes, and the vegetation index rendered beside the raw camera view.">
         <source src="video/perception-bench.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -697,12 +552,12 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </div>
 
     <div class="bleed gallery gallery--wide">
-      <figure>
-        <img src="img/index-bench.jpg" alt="A laptop screen showing the raw camera view on the left and the vegetation index view on the right, where a green cloth is the only bright region.">
+      <figure style="--shape:1.951">
+        <img data-land src="img/index-bench.jpg" srcset="img/w/index-bench-640.webp 640w, img/w/index-bench-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1200" height="615" loading="lazy" decoding="async" alt="A laptop screen showing the raw camera view on the left and the vegetation index view on the right, where a green cloth is the only bright region.">
         <figcaption>Raw against index. The green target is the only thing the index holds onto.</figcaption>
       </figure>
-      <figure>
-        <img src="img/detection-bench.jpg" alt="A monitor showing live detection output with labelled bounding boxes and confidence values.">
+      <figure style="--shape:1.667">
+        <img data-land src="img/detection-bench.jpg" srcset="img/w/detection-bench-640.webp 640w, img/w/detection-bench-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1200" height="720" loading="lazy" decoding="async" alt="A monitor showing live detection output with labelled bounding boxes and confidence values.">
         <figcaption>Detection running on the same feed, boxes and confidences drawn live.</figcaption>
       </figure>
     </div>
@@ -711,39 +566,45 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure">The work I am on now closes the loop: the aircraft triggers its own re-survey of a region from what it senses in flight, rather than flying a plan fixed before takeoff. This is where the project meets the control and autonomy questions I want to work on at doctoral level.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="sahelsense/papers">
     <div class="rail"><b>05</b><span>Papers</span></div>
     <h3 class="sec">Two papers under review</h3>
-    <p class="measure"><strong>Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing.</strong> M. M. Bardi, sole author. Under review for ICRA 2027. Built on the platform above and on measured link capacity rather than assumed figures.</p>
-    <p class="measure"><strong>Predicting Thrust-Margin Collapse in the Virmaya-33A Hybrid VTOL Quadplane: Software-in-the-Loop Reproduction of a Documented Hover Failure Under Inertia, CG, and Motor-Model Uncertainty.</strong> M. M. Bardi, A. A. Asimiyu. Under review. Reproduces in SITL the hover fault traced above.</p>
+    <p class="measure"><strong>Bandwidth-Constrained Aerial Survey: Measured Uplink Capacity and Onboard Vegetation Indexing.</strong> M.&nbsp;M.&nbsp;Bardi, sole author. Under review for ICRA 2027. Built on the platform above and on measured link capacity rather than assumed figures.</p>
+    <p class="measure"><strong>Predicting Thrust-Margin Collapse in the Virmaya-33A Hybrid VTOL Quadplane: Software-in-the-Loop Reproduction of a Documented Hover Failure Under Inertia, CG, and Motor-Model Uncertainty.</strong> M.&nbsp;M.&nbsp;Bardi, A.&nbsp;A.&nbsp;Asimiyu. Under review. Reproduces in SITL the hover fault traced above.</p>
 
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="sahelsense/fabrication">
     <div class="rail"><b>06</b><span>Fabrication</span></div>
     <h3 class="sec">Built by hand, in Zaria</h3>
     <p class="measure">Wing and fuselage cores were cut and shaped from foam, then glassed and faired. There was no airframe supplier in the loop and no kit to fall back on, which is why the propulsion work above had to come from measurement rather than from a datasheet.</p>
     <div class="bleed gallery">
       <figure>
-        <img src="img/build-foam-cores.jpg" alt="Foam wing panels, tail surfaces and a fuselage profile laid out on a workbench.">
+        <img src="img/build-foam-cores.jpg" srcset="img/w/build-foam-cores-640.webp 640w, img/w/build-foam-cores-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1956" loading="lazy" decoding="async" alt="Foam wing panels, tail surfaces and a fuselage profile laid out on a workbench.">
         <figcaption>Cores and surfaces cut, before shaping.</figcaption>
       </figure>
       <figure>
-        <img src="img/build-shaping.jpg" alt="Shaping a foam fuselage blank by hand with a sanding block.">
+        <img src="img/build-shaping.jpg" srcset="img/w/build-shaping-640.webp 640w, img/w/build-shaping-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1956" loading="lazy" decoding="async" alt="Shaping a foam fuselage blank by hand with a sanding block.">
         <figcaption>Fuselage blank shaped by hand.</figcaption>
       </figure>
       <figure>
-        <img src="img/build-fuselage.jpg" alt="A shaped foam fuselage on the bench with a rotary tool in hand and foam dust everywhere.">
+        <img src="img/build-fuselage.jpg" srcset="img/w/build-fuselage-640.webp 640w, img/w/build-fuselage-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1467" loading="lazy" decoding="async" alt="A shaped foam fuselage on the bench with a rotary tool in hand and foam dust everywhere.">
         <figcaption>Fuselage cut and faired, with the wing panels waiting behind it.</figcaption>
       </figure>
       <figure>
-        <img src="img/build-sanding.jpg" alt="Power-sanding the glassed fuselage in the workshop.">
+        <img src="img/build-sanding.jpg" srcset="img/w/build-sanding-640.webp 640w, img/w/build-sanding-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1467" loading="lazy" decoding="async" alt="Power-sanding the glassed fuselage in the workshop.">
         <figcaption>Fairing the glassed fuselage.</figcaption>
       </figure>
     </div>
   </section>
 
-  <div class="wrap" style="padding-inline:0"><a class="back" href="#work">All projects</a></div>
+  <nav class="onward" aria-label="More projects">
+    <a class="onward__next" href="#hand">
+      <span><span class="meta">Next project</span><b>Vision-controlled hand</b><span class="go">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></span>
+      <img src="img/hand-card.jpg" srcset="img/w/hand-card-640.webp 640w, img/w/hand-card-1100.webp 1100w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1100" height="688" loading="lazy" decoding="async" alt="">
+    </a>
+    <a class="back" href="#work">All projects</a>
+  </nav>
 </div>
 </article>
 
@@ -752,13 +613,13 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 <div class="wrap">
   <a class="back" href="#work">All projects</a>
 
-  <section class="band first">
+  <section class="band first first--split">
     <div class="eyebrow"><span>Ongoing</span><span>InMoov platform</span></div>
     <h2 class="view-title">A printed hand that mirrors yours</h2>
     <p class="standfirst">A camera watches a human hand and a 3D-printed hand copies it, live. <strong>No gloves, no markers, no controller. Hold up your hand and the machine holds up its own.</strong></p>
 
     <div class="bleed vid">
-      <video controls preload="metadata" playsinline poster="video/hand-mirror-poster.jpg" aria-label="A 3D-printed robotic hand mirroring the gestures of a human hand held up beside it, in real time.">
+      <video controls preload="none" playsinline data-len="0:22" style="--ar:720/1280" data-poster="video/hand-mirror-poster.jpg" aria-label="A 3D-printed robotic hand mirroring the gestures of a human hand held up beside it, in real time.">
         <source src="video/hand-mirror.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -770,13 +631,13 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="hand/how-it-works">
     <div class="rail"><b>01</b><span>How it works</span></div>
     <h3 class="sec">From camera to tendon</h3>
     <p class="measure">A MediaPipe pipeline extracts hand landmarks from a live camera feed, and those landmarks are mapped to joint targets. The targets drive tendon-driven fingers through MG996R servos on a PCA9685 driver, with an ESP32-CAM supplying the capture stream. The mechanism is the InMoov open platform, printed and assembled here.</p>
 
     <div class="bleed vid">
-      <video controls preload="metadata" playsinline poster="video/hand-tracking-poster.jpg" aria-label="MediaPipe hand landmark tracking running on a laptop, with a skeleton overlay following a moving hand.">
+      <video controls preload="none" playsinline data-len="0:07" style="--ar:480/854" data-poster="video/hand-tracking-poster.jpg" aria-label="MediaPipe hand landmark tracking running on a laptop, with a skeleton overlay following a moving hand.">
         <source src="video/hand-tracking.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -790,38 +651,44 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure"><a href="https://github.com/mk-bardi/Vision-Based-Robotic-Hand-with-media-pipe">github.com/mk-bardi/Vision-Based-Robotic-Hand-with-media-pipe</a></p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="hand/edge-port">
     <div class="rail"><b>02</b><span>Edge port</span></div>
     <h3 class="sec">Off the laptop, onto the robot</h3>
     <p class="measure">The pipeline first ran on a laptop with the robot as a peripheral. I then ported the control path to run standalone on a Raspberry Pi 4B and an Orange Pi, so the system is self-contained rather than tethered to a workstation.</p>
     <p class="measure">That is the same constraint as the aircraft, arrived at from a different direction. Inference has to happen where the machine is, because a robot that needs a laptop nearby is not a robot, it is a peripheral.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="hand/build">
     <div class="rail"><b>03</b><span>Build</span></div>
     <h3 class="sec">Printed and assembled</h3>
     <p class="measure">Every part was printed and assembled here, then tendon-routed and bench-tested servo by servo.</p>
     <div class="bleed gallery">
       <figure>
-        <img src="img/hand-print-parts.jpg" alt="A 3D printer bed covered with printed finger joints and linkages.">
+        <img src="img/hand-print-parts.jpg" srcset="img/w/hand-print-parts-640.webp 640w, img/w/hand-print-parts-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1159" loading="lazy" decoding="async" alt="A 3D printer bed covered with printed finger joints and linkages.">
         <figcaption>Finger joints and linkages off the bed.</figcaption>
       </figure>
       <figure>
-        <img src="img/hand-print-forearm.jpg" alt="Printed forearm shell sections on the printer bed.">
+        <img src="img/hand-print-forearm.jpg" srcset="img/w/hand-print-forearm-640.webp 640w, img/w/hand-print-forearm-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1324" loading="lazy" decoding="async" alt="Printed forearm shell sections on the printer bed.">
         <figcaption>Forearm shell sections.</figcaption>
       </figure>
       <figure>
-        <img src="img/hand-assembly.jpg" alt="Assembling printed parts and servo electronics at a desk.">
+        <img src="img/hand-assembly.jpg" srcset="img/w/hand-assembly-640.webp 640w, img/w/hand-assembly-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1467" loading="lazy" decoding="async" alt="Assembling printed parts and servo electronics at a desk.">
         <figcaption>Assembly and servo bring-up.</figcaption>
       </figure>
       <figure>
-        <img src="img/hand-assembled.jpg" alt="The assembled InMoov hand and forearm.">
+        <img src="img/hand-assembled.jpg" srcset="img/w/hand-assembled-640.webp 640w, img/w/hand-assembled-1100.webp 1100w" sizes="(max-width:60rem) 46vw, 19rem" width="1100" height="1956" loading="lazy" decoding="async" alt="The assembled InMoov hand and forearm.">
         <figcaption>Complete, before tendon tensioning.</figcaption>
       </figure>
     </div>
   </section>
 
-  <div class="wrap" style="padding-inline:0"><a class="back" href="#work">All projects</a></div>
+  <nav class="onward" aria-label="More projects">
+    <a class="onward__next" href="#carla">
+      <span><span class="meta">Next project</span><b>Autonomous driving stack</b><span class="go">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></span>
+      <img src="img/carla-rviz.jpg" srcset="img/w/carla-rviz-640.webp 640w, img/w/carla-rviz-1100.webp 1100w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1100" height="688" loading="lazy" decoding="async" alt="">
+    </a>
+    <a class="back" href="#work">All projects</a>
+  </nav>
 </div>
 </article>
 
@@ -836,12 +703,12 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="standfirst">A ROS 2 stack that plans a route, watches the road ahead with LiDAR and steers a car through 14 goals in CARLA. <strong>I led Team ABU Zaria into the Shell Eco-marathon Autonomous Programming Competition 2025.</strong></p>
 
     <figure class="hero-fig">
-      <img src="img/carla-stack.jpg" alt="A Linux desktop with the CARLA simulator running on the right showing a car driving a suburban street, and on the left a Python test script, a system monitor, and a terminal logging run progress and speed.">
+      <img src="img/carla-stack.jpg" srcset="img/w/carla-stack-640.webp 640w, img/w/carla-stack-1200.webp 1200w" sizes="(max-width:84rem) 92vw, 77rem" width="1500" height="878" loading="lazy" decoding="async" alt="A Linux desktop with the CARLA simulator running on the right showing a car driving a suburban street, and on the left a Python test script, a system monitor, and a terminal logging run progress and speed.">
       <figcaption><b>An early test run.</b> The standalone test script, system monitor and run log on the left, the simulator on the right.</figcaption>
     </figure>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="carla/stack">
     <div class="rail"><b>01</b><span>The stack</span></div>
     <h3 class="sec">Planning, perception, control</h3>
     <p class="measure">Four processes. Three are ours, and the fourth is the bridge the competition provides between ROS 2 and the simulator. The bridge publishes odometry, speed, a VLP-16 LiDAR and a depth camera, and takes throttle, brake, steering, gear and handbrake commands back. Each of our nodes answers one question.</p>
@@ -859,7 +726,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <div class="stack"><span>ROS 2</span><span>CARLA</span><span>Python</span><span>A* planning</span><span>Pure pursuit</span><span>PID</span><span>LiDAR</span></div>
 
     <div class="bleed vid vid--wide">
-      <video controls preload="metadata" playsinline poster="video/carla-run-poster.jpg" aria-label="RViz on a desktop monitor during a CARLA run: the vehicle's lidar point cloud around a grid on the right, and the front camera feed of the simulated street on the left.">
+      <video controls preload="none" playsinline data-len="1:22" style="--ar:848/464" data-poster="video/carla-run-poster.jpg" aria-label="RViz on a desktop monitor during a CARLA run: the vehicle's lidar point cloud around a grid on the right, and the front camera feed of the simulated street on the left.">
         <source src="video/carla-run.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -871,7 +738,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure"><a href="https://github.com/mk-bardi/ABU_shell_auto">github.com/mk-bardi/ABU_shell_auto</a></p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="carla/planning">
     <div class="rail"><b>02</b><span>Planning</span></div>
     <h3 class="sec">Two problems, solved in two different places</h3>
     <p class="measure">Getting a vehicle around a set of goals is really two questions, and they are easy to run together. Which order should the goals be visited in, and how does the car get from one goal to the next. They are solved at different levels here, and only one of them runs live.</p>
@@ -898,7 +765,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure">CARLA is only useful as a test bench if two runs of the same controller produce comparable numbers, and the early standalone test script was set up around that. The traffic manager runs in synchronous mode, so the simulation steps in lockstep with the client rather than drifting with whatever the machine is doing. Every traffic light in the world is forced green for the duration of a run. That second one is not a shortcut, it is removing a variable: a red light that catches one run and not the next contaminates the comparison with something that has nothing to do with the controller under test. Runs are timed over a fixed 120 second window, with progress and speed logged throughout.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="carla/driving">
     <div class="rail"><b>03</b><span>Driving</span></div>
     <h3 class="sec">Seeing the road, then following the path</h3>
 
@@ -912,27 +779,34 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure">Cruise target is 8&nbsp;m/s, capped by a ceiling set from the obstacle distance: full cruise beyond 6&nbsp;m, ramping down to a stop at 3&nbsp;m. The sign of the PID output chooses throttle or brake. Gear and handbrake are republished every cycle, so a bridge restart cannot leave the car sitting in neutral.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="carla/debugging">
     <div class="rail"><b>04</b><span>Debugging</span></div>
     <h3 class="sec">The bugs that did not throw</h3>
     <p class="measure">Most of the bugs were ordinary: an import the environment did not have, the wrong goal list, a launch file hardcoded to localhost, the car&rsquo;s own body showing up as an obstacle, and three separate ways for obstacle handling to deadlock the car.</p>
     <p class="measure">The two that took longest were the frame conversion and the steering sign, and they had the same shape. Both produced plausible numbers, raised no exception, and simply pointed the wrong way. Neither could be found by reading the code. They showed up only by comparing what the car did against what it should have done, which is the argument for keeping the conversion and the steering law in small modules that can be checked against known answers.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="carla/team">
     <div class="rail"><b>05</b><span>The team</span></div>
     <h3 class="sec">Leading Team ABU Zaria</h3>
     <p class="measure">Team Lead for the Shell Eco-marathon Autonomous Programming Competition 2025, entered as Team ABU Zaria from Ahmadu Bello University. I also served as Technical Lead for the Shell Eco-marathon electric category in 2024 and 2025, and as Program Director of the ABU Zaria Raspberry Pi Community.</p>
+    <p class="measure">We were the only team from Sub-Saharan Africa at the 2025 competition: Abubakar-Sadiq Saidu, Mahmud Lawal, Jehoshaphat Urom and me. The stack ran on CARLA 0.9.15 and a GTX 1060 then. A year later I came back to the same repository on an RTX 4060 Ti.</p>
     <div class="bleed gallery gallery--wide">
-      <figure>
-        <img src="img/carla-team.jpg" alt="Presenting the system architecture at a whiteboard to seated teammates, with ROS, A* path planning and deep learning object detection written up.">
+      <figure style="--shape:0.750">
+        <img src="img/carla-team.jpg" srcset="img/w/carla-team-640.webp 640w, img/w/carla-team-1200.webp 1200w" sizes="(max-width:60rem) 46vw, 19rem" width="1300" height="1733" loading="lazy" decoding="async" alt="Presenting the system architecture at a whiteboard to seated teammates, with ROS, A* path planning and deep learning object detection written up.">
         <figcaption>Setting out the architecture with the team: operating system, path planning, object detection, and who owns what.</figcaption>
       </figure>
     </div>
     <p class="measure"><a href="https://www.linkedin.com/posts/activity-7334395251039559680-1u8r">Run footage from the competition, on LinkedIn</a></p>
   </section>
 
-  <div class="wrap" style="padding-inline:0"><a class="back" href="#work">All projects</a></div>
+  <nav class="onward" aria-label="More projects">
+    <a class="onward__next" href="#lumina">
+      <span><span class="meta">Next project</span><b>Lumina</b><span class="go">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></span>
+      <img src="img/lumina-card.jpg" srcset="img/w/lumina-card-640.webp 640w, img/w/lumina-card-1100.webp 1100w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1100" height="688" loading="lazy" decoding="async" alt="">
+    </a>
+    <a class="back" href="#work">All projects</a>
+  </nav>
 </div>
 </article>
 
@@ -941,25 +815,25 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
 <div class="wrap">
   <a class="back" href="#work">All projects</a>
 
-  <section class="band first">
+  <section class="band first first--split">
     <div class="eyebrow"><span>FundusAI</span><span>2024&ndash;2025</span><span>Pre-clinical</span></div>
     <h2 class="view-title">Lumina: retinal screening that fits in a hand and talks to a phone</h2>
     <p class="standfirst">Diabetic retinopathy is one of the leading causes of blindness, and it is preventable when it is caught. <strong>What is scarce is not the treatment. It is the screening.</strong></p>
 
     <figure class="hero-fig">
-      <img src="img/lumina-render.jpg" alt="Render of the FundusAI Lumina: a handheld retinal imaging device with a lens assembly at the front and a moulded grip.">
+      <img src="img/lumina-render.jpg" srcset="img/w/lumina-render-640.webp 640w, img/w/lumina-render-1200.webp 1200w" sizes="(max-width:84rem) 92vw, 77rem" width="1400" height="1167" loading="lazy" decoding="async" alt="Render of the FundusAI Lumina: a handheld retinal imaging device with a lens assembly at the front and a moulded grip.">
       <figcaption><b>FundusAI Lumina.</b> Handheld fundus imaging device that interfaces with a smartphone.</figcaption>
     </figure>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="lumina/problem">
     <div class="rail"><b>01</b><span>The problem</span></div>
     <h3 class="sec">The bottleneck is the instrument, not the diagnosis</h3>
     <p class="measure">Fundus cameras are expensive, fixed and concentrated in specialist eye clinics. In most of the places where diabetes is rising fastest, that means a patient is never screened at all, and the first anyone knows of the disease is when sight is already going. Africa carries a rising diabetic burden and very little of the diagnostic equipment that goes with it.</p>
     <p class="measure">Lumina attacks the access problem rather than the diagnostic one. It is built to be cheap enough and portable enough to put in the hands of an ordinary healthcare worker, and it interfaces with a smartphone rather than requiring a workstation of its own.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="lumina/device">
     <div class="rail"><b>02</b><span>The device</span></div>
     <h3 class="sec">Imaging, then reading the image</h3>
     <p class="measure">On the optical side, an adjustable coloured lighting system improves retinal illumination and a focus adjustment lets the operator work across different patients rather than a narrow ideal case. Both exist because the device has to work in the hands of a non-specialist, in a room that was not built for ophthalmology.</p>
@@ -976,14 +850,20 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="lumina/my-part">
     <div class="rail"><b>03</b><span>My part</span></div>
     <h3 class="sec">What I worked on</h3>
     <p class="measure">Volunteer Prototyping Engineer at FundusAI, 2024 to 2025. I contributed to the design of the device, the simulation work behind it, and the prototyping that turned the design into something physical to test.</p>
     <p class="measure">Lumina is FundusAI&rsquo;s product and the engineering detail is theirs, so this page describes the device at the level the project describes itself publicly and stops there. I am glad to talk about my own contribution and the methods I used where that is appropriate.</p>
   </section>
 
-  <div class="wrap" style="padding-inline:0"><a class="back" href="#work">All projects</a></div>
+  <nav class="onward" aria-label="More projects">
+    <a class="onward__next" href="#medicaid">
+      <span><span class="meta">Next project</span><b>MEDIC-AID</b><span class="go">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></span>
+      <img src="img/medicaid-render.jpg" srcset="img/w/medicaid-render-640.webp 640w, img/w/medicaid-render-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1500" height="822" loading="lazy" decoding="async" alt="">
+    </a>
+    <a class="back" href="#work">All projects</a>
+  </nav>
 </div>
 </article>
 
@@ -998,7 +878,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="standfirst">Medication Electronic Dispenser with Integrated Caregiver Alerts and IoT Dashboard. <strong>Turning a motor is the easy half. The work is in confirming the dose left the machine, and telling someone when it did not.</strong></p>
 
     <div class="bleed vid vid--wide">
-      <video controls preload="metadata" playsinline poster="video/medicaid-render-poster.jpg" aria-label="CAD animation of the MEDIC-AID dispenser: three hoppers loading with pills, the assembled unit, and a dose landing in the collection tray.">
+      <video controls preload="none" playsinline data-len="0:14" style="--ar:1280/720" data-poster="video/medicaid-render-poster.jpg" aria-label="CAD animation of the MEDIC-AID dispenser: three hoppers loading with pills, the assembled unit, and a dose landing in the collection tray.">
         <source src="video/medicaid-render.mp4" type="video/mp4">
         Your browser cannot play this video.
       </video>
@@ -1008,14 +888,14 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="medicaid/system">
     <div class="rail"><b>01</b><span>The system</span></div>
     <h3 class="sec">Three stages, one dose</h3>
     <p class="measure">A patient on several medications takes a different combination at different hours. MEDIC-AID holds three drugs in three independent hoppers, each with its own stepper and its own drop sensor, and assembles a dose out of them on a schedule. The default programme runs three doses a day at 08:00, 14:00 and 20:00, each specifying how many pills come from which stage, so a dose can be one from stage one and two from stage two and nothing from stage three.</p>
     <p class="measure">When a dose is due, the unit alerts the patient for five seconds before anything moves, dispenses stage by stage, and reports the outcome. A stage set to zero pills is skipped rather than cycled.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="medicaid/dispensing">
     <div class="rail"><b>02</b><span>Dispensing</span></div>
     <h3 class="sec">Closed loop, not open loop</h3>
     <p class="measure">The naive version of this machine turns the motor a fixed number of steps and assumes a pill came out. That assumption fails exactly when it matters, on an empty hopper or a jam, and it fails silently.</p>
@@ -1036,7 +916,7 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="medicaid/remote">
     <div class="rail"><b>03</b><span>Remote</span></div>
     <h3 class="sec">Schedule, commands and a caregiver on the other end</h3>
     <p class="measure">The dispenser talks to a hosted backend over HTTPS, which is what a caregiver reaches through Telegram and through the dashboard. Three things cross that link.</p>
@@ -1044,32 +924,32 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     <p class="measure">In the other direction the unit posts an event stream: dose started, stage dispensed with target against actual, dose completed, and fault with its reason. That stream is the record a caregiver sees, and it is what makes a missed dose visible on the day rather than at the next refill.</p>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="medicaid/hardware">
     <div class="rail"><b>04</b><span>Hardware</span></div>
     <h3 class="sec">The board</h3>
     <p class="measure">The hardware design puts an ESP32-S2-WROVER against a DS3231M real-time clock. Each of the three bipolar steppers gets its own DRV8833 driver with its fault line brought back to the microcontroller. Pill detection is piezoelectric: a sensor on each chute picks up the impact of a pill passing, which is the event the counting logic above consumes.</p>
     <p class="measure"><b>Status:</b> designed and simulated, hardware in progress. The firmware, the dispensing logic and the alerting path all run end to end in simulation; the board and the enclosure are being built.</p>
     <div class="bleed">
       <figure class="fig-doc">
-        <img src="img/medicaid-schematic.jpg" alt="Schematic of the MEDIC-AID board: ESP32-S2-WROVER, DS3231M real-time clock, three DRV8833 stepper drivers with bipolar motors, three piezoelectric sensors, buzzer and indicator LED.">
+        <img src="img/medicaid-schematic.jpg" srcset="img/w/medicaid-schematic-640.webp 640w, img/w/medicaid-schematic-1200.webp 1200w" sizes="(max-width:84rem) 92vw, 77rem" width="1800" height="1286" loading="lazy" decoding="async" alt="Schematic of the MEDIC-AID board: ESP32-S2-WROVER, DS3231M real-time clock, three DRV8833 stepper drivers with bipolar motors, three piezoelectric sensors, buzzer and indicator LED.">
         <figcaption>Three driver channels, three piezoelectric drop sensors, clock, buzzer and indicator, around an ESP32-S2-WROVER.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="medicaid/simulation">
     <div class="rail"><b>05</b><span>Simulation</span></div>
     <h3 class="sec">Verified in simulation before hardware</h3>
     <p class="measure">The whole system was brought up in Wokwi first, with the full firmware including Wi-Fi and the backend calls, so the dispensing logic and the alerting path could be exercised before any board existed. Two substitutions were made deliberately and recorded rather than left to surprise anyone later: the simulator carries a DS1307 in place of the DS3231, an API difference noted for real deployment, and the piezoelectric drop sensors are stood in for by push buttons, which produce the same discrete detection event the counting logic consumes.</p>
     <div class="bleed">
       <figure class="fig-doc">
-        <img src="img/medicaid-wokwi.jpg" alt="The Wokwi simulation: an ESP32 DevKit wired to three stepper motors, three green drop buttons, a red manual dose button, a real-time clock module, buzzer and LED.">
+        <img src="img/medicaid-wokwi.jpg" srcset="img/w/medicaid-wokwi-640.webp 640w, img/w/medicaid-wokwi-1200.webp 1200w" sizes="(max-width:84rem) 92vw, 77rem" width="1200" height="787" loading="lazy" decoding="async" alt="The Wokwi simulation: an ESP32 DevKit wired to three stepper motors, three green drop buttons, a red manual dose button, a real-time clock module, buzzer and LED.">
         <figcaption>The simulation build. Three steppers, three drop events standing in for the piezo sensors, a manual dose button, clock, buzzer and indicator.</figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="band grid">
+  <section class="band grid" id="medicaid/decisions">
     <div class="rail"><b>06</b><span>Decisions</span></div>
     <h3 class="sec">The choices, and why</h3>
     <p class="measure">Much of the engineering on this project sits in decisions rather than in code, so these are worth setting out plainly.</p>
@@ -1098,37 +978,19 @@ h2.sec{font-size:clamp(1.4rem,3.2vw,1.9rem);letter-spacing:-.018em}
     </ol>
   </section>
 
-  <div class="wrap" style="padding-inline:0"><a class="back" href="#work">All projects</a></div>
+  <nav class="onward" aria-label="More projects">
+    <a class="onward__next" href="#sahelsense">
+      <span><span class="meta">Next project</span><b>SahelSense</b><span class="go">Read more <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></span>
+      <img src="img/airframe-abu-hero.jpg" srcset="img/w/airframe-abu-hero-640.webp 640w, img/w/airframe-abu-hero-1200.webp 1200w" sizes="(max-width:47.5rem) 92vw, (max-width:84rem) 46vw, 38rem" width="1700" height="1063" loading="lazy" decoding="async" alt="">
+    </a>
+    <a class="back" href="#work">All projects</a>
+  </nav>
 </div>
 </article>
 
-<div class="wrap">
-  <footer class="foot">Muhammad Mukhtar Bardi &middot; Aerial robotics, simulation and autonomous systems &middot; Abuja, Nigeria</footer>
-</div>
-
-<script>
-(function(){
-  var views = Array.prototype.slice.call(document.querySelectorAll('[data-view]'));
-  var index = document.getElementById('index');
-  function route(){
-    var id = (location.hash || '').replace('#','');
-    var view = null;
-    for (var i=0;i<views.length;i++){ if (views[i].getAttribute('data-view') === id) { view = views[i]; break; } }
-    index.hidden = !!view;
-    views.forEach(function(v){ v.hidden = (v !== view); });
-    if (view){
-      window.scrollTo(0,0);
-    } else if (id){
-      var target = document.getElementById(id);
-      if (target) { target.scrollIntoView(); } else { window.scrollTo(0,0); }
-    } else {
-      window.scrollTo(0,0);
-    }
-  }
-  window.addEventListener('hashchange', route);
-  route();
-})();
-</script>
+<footer class="foot">
+  <div class="wrap"><span>Muhammad Mukhtar Bardi &middot; Aerial robotics, simulation and autonomous systems &middot; Abuja, Nigeria</span><a href="#">Home</a></div>
+</footer>
 
 </body>
 </html>
